@@ -298,3 +298,16 @@ Snapshot сохраняет достигнутую стадию понимани
 **Канонические источники:** research_lab/Research/IP-001/DECISIONS.md D124, commit 5016cfc30c0afbb470f27ab0b20e57bcb204f16e; editorial_system VIA-025 commit 12d14589f32d74515f60d2ced71f7eacf004db39 и VIA-026–029 Coach Intake; MASTER_ROADMAP commit 5803055eceb36bf7c22e454b5bcdd62d798bfec7; Project_Map commit 5a094ad5004911f061ad27add1bf42e0f0b2cd65.
 **Межветочное значение:** прежние октябрьские точки входа IP-001 заменены D124; карты не дают новых полномочий. Snapshot и постоянные пакеты ролей не менялись.
 **Следующий шаг:** Director передаёт три вердикта Owner; Coach интегрирует 025, остальные Editors выполняют активные проверки; RQ-RL-002 сохраняет P1.
+
+
+---
+
+## 2026-12-08 — Evidence Package принят / общепроектное Learning: сравнительное предложение
+
+**Ветка / процесс:** Project Overview, ветка №2 из трёх известных; bounded compatibility review по передаче Owner. Временная роль не активировалась.
+**Вход / полномочие:** [Evidence Development Package — Publication System](https://github.com/inprofundo777-wq/editorial_system/blob/a2055172a03bf45f69a5c3f17f1c2c03269df55e/Development/Proposals/Evidence-Development-Package-2026-12-08.md), §§1–8 и адресное поручение §10. Пакет принят и рассмотрен; §9 остаётся у Publication Master.
+**Материальный результат:** [Learning Compatibility Proposal](https://github.com/inprofundo777-wq/project_hub/blob/fcbdeb63c071ad11f147db4ad973be6ec37181c1/Development/In-Profundo-Learning-Compatibility-Proposal-2026-12-08.md), статус PROPOSAL / FOR OWNER REVIEW / NOT IMPLEMENTED. Сопоставлены Editorial, Research Lab, Overview, Books и Content Intelligence; предложены общий минимум передачи/приёма, исторический поиск, разделение решения/внедрения/Validation и ограниченная проверка на двух естественных случаях.
+**Квалификации:** нынешний Coach threshold уже допускает существенные единичные сигналы; общего supervisor не создаётся. Notion проверен частично: доступны HUB и схемы представлений тем/состояний; связанный Analytics не прочитан (object_not_found). Полная историческая трассировка и права записи Notion не проверены. Первая рекомендация — существующие GitHub-контейнеры; новая функция Notion требует отдельного решения.
+**Проверка:** полный readback Proposal посимвольно совпал с подготовленным текстом. SHA содержимого 9c12a68b7adb42ea0561e7cb7dca1f5cd0cbcabc; source manifest закрепляет редакции и ширину чтения. Карты, Snapshot, постоянные роли, нормы и базы не менялись.
+**Continuity / следующий gate:** Owner рассматривает §11 Proposal — разрешить ограниченную проверку / вернуть / отложить с условием. До решения пилот не активирован. Publication Master продолжает FB/TG quality-first consultations/addenda → исторические DIST/библиотеки → два экспериментальных Prompt → установленный Owner gate, не ожидая этого общепроектного решения. Развитие диалога Master с Owner и поиска опыта остаётся отдельной открытой задачей.
+**Exit:** сравнительное задание завершено передачей предложения Owner; Overview возвращается к масштабу целого.
