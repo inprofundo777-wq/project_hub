@@ -1,5 +1,7 @@
 # Learning в In Profundo — совместимость механизмов и предложение ограниченной проверки
 
+> **Уточнение Owner и продолжение рассмотрения — 08.12.2026.** До решения об ограниченном пилоте Owner поручил глубже проверить фактическую практику Learning других систем и включить общее пространство входа/выхода evidence с паспортом ответственных. Проверка Research Lab и уточнённый проект общего контейнера сохранены в [следующем рабочем Review](https://github.com/inprofundo777-wq/project_hub/blob/6a620f60d0c9fecdba7f136341deba78b9a65225/Development/Research-Lab-Learning-Practice-and-Common-Container-Review-2026-12-08.md). Рекомендация ниже о распределённых носителях дополняется общей рабочей очередью дел Learning; выбор инструмента открыт. Прежняя развилка §11 не утверждена: текущий gate — обсудить проверенную практику и устройство контейнера. Пилот и внедрение не активированы. Исходный текст сохранён ниже; [первоначальная неизменяемая редакция](https://github.com/inprofundo777-wq/project_hub/blob/fcbdeb63c071ad11f147db4ad973be6ec37181c1/Development/In-Profundo-Learning-Compatibility-Proposal-2026-12-08.md) остаётся доступной.
+
 **Дата:** 08.12.2026 (Europe/Tallinn)  
 **Автор:** Project Overview, ветка №2 из трёх известных  
 **Статус:** PROPOSAL / FOR OWNER REVIEW / NOT IMPLEMENTED  
