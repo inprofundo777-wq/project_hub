@@ -3,7 +3,8 @@
 **Полное имя:** Project Overview & Continuity Partner  
 **Версия:** v0.4 Candidate  
 **Статус:** 🟡 Working Candidate / Document Stewardship pilot active / practical validation partial
-**Дата редакции:** 9 сентября 2026
+**Дата редакции:** 9 сентября 2026  
+**Адресная сверка:** 9 декабря 2026 — Research ownership и позднейшее evidence; версия и validation verdict сохранены.
 
 ## 1. Назначение
 
@@ -28,7 +29,7 @@ Project Overview действует как working project-level capability пр
 
 Документация роли не может переопределять DNA, присваивать полномочия Owner, Master, Coach, Strategist или Research и превращать working practice в норму всего проекта без отдельного принятия.
 
-Настоящий пакет фиксирует исторический опыт, поправки Owner и кандидатную рабочую модель. DS-01 подтвердил восстановление роли в одном свежем контексте; DS-02 и DS-04 подтвердили отдельные безопасные поведения. Итоговые verdict и их границы установлены в [`Follow-up Validation Disposition`](./Audits/2026-09/Follow_Up_Validation_Disposition_2026-09-09.md), не переписывающем исходные Evidence Records. Повторяемая устойчивость, реальный Temporary Role Exit и межсистемная переносимость остаются открыты.
+Настоящий пакет фиксирует исторический опыт, поправки Owner и кандидатную рабочую модель. DS-01 подтвердил восстановление роли в одном свежем контексте; DS-02 и DS-04 подтвердили отдельные безопасные поведения. Итоговые verdict и их границы установлены в [`Follow-up Validation Disposition`](./Audits/2026-09/Follow_Up_Validation_Disposition_2026-09-09.md), не переписывающем исходные Evidence Records. Повторяемая устойчивость и межсистемная переносимость остаются открыты. Позднейшее документированное evidence временной работы и выхода приведено в §11; оно не заменяет отдельный verdict DS-03.
 
 `Write_Authority.md` и `Observation_Pool.md` используются соответственно как Discussion Draft и Working Pilot. Они поддерживают практическую проверку Document Stewardship, но пока не создают общепроектную норму и не расширяют полномочия Project Overview.
 
@@ -108,7 +109,7 @@ Strategist отвечает за Portfolio, Content Horizon и рабочую с
 
 ### Research — working boundary
 
-Research System отвечает за исследовательскую capability. Постоянный аналог Coach для Research пока не сформирован. Project Overview может временно помочь восстановить или спроектировать недостающую capability, но не становится постоянным Research leader.
+Research Lab имеет собственную [систему ролей](https://github.com/inprofundo777-wq/research_lab/blob/main/Roles/README.md): Director отвечает за развитие capability под решениями Owner, Project Lead ведёт конкретный проект/ограниченный цикл, Researcher выполняет исследование, Auditor — отдельную независимую проверку. Их Scoped Active ограничен [реестром версий](https://github.com/inprofundo777-wq/research_lab/blob/main/Roles/VERSION_REGISTRY.md) и текущим назначением; более широкие режимы не предполагаются. Project Overview маршрутизирует вопрос к действующему владельцу и может временно помогать восстановлению или проектированию только по поручению Owner; постоянным Research leader не становится.
 
 Границы Coach, Strategist и Research в этом разделе являются working ownership map, основанной на явных поправках Owner в аудите. Они не заменяют будущую нормативную фиксацию в `FRM-001`.
 
@@ -208,11 +209,13 @@ Temporary System Design — не основная идентичность ро�
 🟢 DS-04: Observation restraint проявился; дублирующий технический сигнал не был записан.  
 🟢 Первый автономный Observation trigger и первый Post-Write Consistency Check выполнены в реальной работе текущей ветки.  
 🟡 `Write_Authority.md` остаётся Discussion Draft 0.2; `Observation_Pool.md` — Working Pilot.  
-🟡 Research role capture исправлен на уровне одного fresh-context recovery; положительный Temporary Role Exit и Research handoff не проверены.  
+🟡 Research role capture исправлен на уровне одного fresh-context recovery. Позднее зафиксирован рабочий случай temporary-role work / exit; независимая оценка DS-03, повторяемая устойчивость и передача Research ownership получателю не подтверждены.  
 🟢 Цикл коррекции аудита завершён; содержательный перенос проверен — 22/22.  
 🟡 v0.4 сформирован как Working Candidate и может использоваться operationally; межсистемная переносимость Document Stewardship не доказана.  
-⚪ DS-03 отложен Owner до реальной задачи после завершения корпуса.  
+⚪ DS-03: исходно отложен Owner до реальной задачи; позднейший случай сохранён для адресной оценки, отдельный итоговый verdict не вынесен.  
 ⚪ Long-term Re-entry после реального интервала не проверен.
+
+Позднейшее evidence: [Frame 10.10.2026](../Development/Brainstorms/Cross-System-Formation-Frame-v0.1.md) фиксирует временный Cross-System Formation Lead — Pilot и раздельные Task Exit / Role Exit / Scale Recovery; запись от 10.10.2026 в [Role Activity Log](./Role_Activity_Log.md) сообщает о передаче, освобождении временной роли и возврате масштаба. Это документированный рабочий случай и самоотчёт исходной ветки, а не независимый PASS DS-03, доказанная повторяемость или проверенная получателем передача Research ownership.
 
 Сначала различаем: способность проявлялась → сбой распознан → исправление проверено. Owner verification не заменяет последнее.
 
