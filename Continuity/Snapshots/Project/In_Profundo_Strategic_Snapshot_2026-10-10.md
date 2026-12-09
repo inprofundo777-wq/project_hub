@@ -1,8 +1,11 @@
 # In Profundo — Project-level Strategic Snapshot
 
 **Дата:** 10 октября 2026  
-**Статус:** CURRENT PROJECT BASELINE  
+**Статус:** HISTORICAL PROJECT BASELINE  
 **Контрольная точка:** operational validation → cross-system architecture / bounded coordination
+
+
+> Навигационная ротация 09.12.2026 по поручению Owner: новая текущая контрольная точка — [09.12.2026](./In_Profundo_Strategic_Snapshot_2026-12-09.md). Исходное понимание и основной текст этого слепка сохранены как история своей даты.
 
 ## 1. Почему созрел новый слепок
 
