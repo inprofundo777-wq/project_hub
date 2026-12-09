@@ -1,9 +1,9 @@
 # Project Overview & Continuity Partner — Project Map
 
 **Статус:** 🟡 Working / Experimental  
-**Версия:** v0.6 — актуализированная Background Map  
+**Версия:** v0.7 — согласованная Background Map  
 **Дата:** 11 октября 2026  
-**Локальная сверка:** 24 ноября 2026 — Editorial System и IP-001  
+**Сверено:** 9 декабря 2026 — IP-001, редакционные очереди, FB/TG, RQ-RL-002 и Learning; остальные области без новой валидации  
 **Назначение:** определить минимальную Background Map In Profundo, которую Project Overview & Continuity Partner должен удерживать при работе с отдельными направлениями.
 
 > Этот документ не является roadmap проекта и не заменяет Strategic Snapshot или Development Map.  
@@ -61,7 +61,9 @@ Project Overview не обязан постоянно обсуждать все 
 
 ### Текущее положение
 
-Publication Role Readiness закрыт с `PASS WITH VALIDATION DEBT`; blocking debt отсутствует. Editorial Product Quality требует real-work evidence. 23–24 ноября третий Portfolio передан в производство: VIA-025–029, пять черновиков, независимые проверки завершены у 025; остальные активированы. VIA-028 прошёл ограниченный библейский/текстовый gate без запуска Research Lab; это локальный редакционный маршрут, не расширение мандата Lab.
+Publication Role Readiness закрыт с `PASS WITH VALIDATION DEBT`; blocking debt отсутствует. VIA-021–024 опубликованы и закрыты — 4/4. Рождественский цикл VIA-025–029: Finalization/Publication Preparation завершены 5/5; 025–027 опубликованы и закрыты (3/5), у 028–029 публикационный шаг `0`, публичность не подтверждена. Portfolio 2026-04: Draft трёх VIA-030–032 `+`, независимые проверки `0`; это ещё не Final Text. Действующая [Role and Capability Map](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/README.md) задаёт имена и маршруты.
+
+Пройденные VIA дают локальное evidence полных циклов, а не универсальный PASS качества любых будущих материалов. Notion Final Update Packages требуют сверки применения в базе.
 
 Cross-System Formation подтвердил границу: Editorial / Publication не принимают автоматически research truth, междисциплинарный синтез или допустимость практического применения. Для статьи существующий downstream route покрывает большую часть работы; пособие, рекомендации и обучение могут требовать отдельного upstream application / product formation.
 
@@ -85,7 +87,7 @@ Research Auditor остаётся независимой audit-функцией.
 
 Wave 2 закрыта. `RQ-RL-001` завершён accepted bounded negative result. Четыре роли v0.1 действуют только в проверенных пределах (`Scoped Active`).
 
-`IP-001`: семь книг прошли Stage 0–3 и на рабочих паузах; COL/1TH/2TH прошли независимый Installation Audit с условиями по D124. Director → Owner (три отдельных решения) → Lead (местные допуски до отбора). Verification, Stage 4 и книжное закрытие не активированы. [Журнал решений](https://github.com/inprofundo777-wq/research_lab/blob/main/Research/IP-001/DECISIONS.md).
+`IP-001`: **13/27 (≈48%)** предварительных Stage 0–3 приняты; рабочие паузы. PHM/2PET/2JHN/3JHN/JUD: пять Stage 2 ACCEPT по D207, Stage 3 назначена D208 / NOT SUBMITTED. Следующий исполнитель Researcher → пять отдельных решений Lead. D198 делегирует Stage 0–3 только текущей пятёрки при пяти ACCEPT и отсутствии материального отклонения; следующая корпусная волна автоматически не разрешается. Verification/MV, Stage 4 и закрытие не выполнены. D127 не действует, знаменатель 27. [Паспорт](https://github.com/inprofundo777-wq/research_lab/blob/main/Research/IP-001/README.md), [журнал](https://github.com/inprofundo777-wq/research_lab/blob/main/Research/IP-001/DECISIONS.md).
 
 `RQ-RL-002 — Христианское сопровождение депрессии и суицидального кризиса`: Formation R2 и Installation существуют. Первоначальная постановка через Research Lab выявила предметную границу: полный запрос требует не только библейской, но и клинической / психологической, suicide-prevention, статистико-методологической, пастырской и application/safety компетенций.
 
@@ -129,6 +131,8 @@ Owner утвердил подход, при котором RQ-RL-002 **не су
 **Функция:** адаптировать опубликованные материалы под каналы и создавать точки входа.
 
 Включает Telegram, Facebook, Microformats и потенциальные другие каналы.
+
+Bounded installation FB/TG восстановлена и независимо проверена. Реальные результаты различаются: **Facebook — RETURN / MATERIAL REWORK REQUIRED; Telegram — NO BLOCKER** в проверенном объёме. Это не отменяет installation/recovery PASS и не подтверждает публикацию сеток или внешний эффект. Overlap решает Coach. [Совместный цикл §§22–29](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md): addenda/исторические DIST/библиотеки → синтез Master → экспериментальные Prompt и отдельный допуск. Этот маршрут не ждёт общего Learning-решения.
 
 > **Publication ≠ Distribution ≠ External Discovery.**
 
@@ -263,9 +267,18 @@ Post-mortem Cross-System Formation показал два связанных proc
 
 Ведущая capability может меняться от блока к блоку. Одинаковая пара capabilities не считается симметричной: если меняется ведущая область, меняется и тип ответа.
 
-Ближайший structural step — общий project carrier RQ-RL-002, который должен удерживать блоки, owners, dependencies, versions, durable outputs, типы проверки, состояния и return routes. Он не должен превращаться в новую постоянную систему только потому, что один запрос сложен.
+[Общий carrier RQ-RL-002](../Development/RQ-RL-002-Project-Carrier-v0.1.md) создан 11.10 и действует как design carrier / Wave 0. Принятое предметное покрытие A–J — 0%; child assignments A/G не созданы. Следующий шаг — точные задания и получение профильных компетенций; carrier не создаётся повторно. Он не должен превращаться в новую постоянную систему только потому, что один запрос сложен.
 
 ---
+
+## 3.14. Learning / использование накопленного опыта
+
+**Статус:** WORKING REVIEW / REVISED PROPOSAL / NOT IMPLEMENTED; открытый общепроектный вопрос.
+
+[Evidence Package](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Proposals/Evidence-Development-Package-2026-12-08.md) передан Master; Overview выполнил [сравнение механизмов](../Development/In-Profundo-Learning-Compatibility-Proposal-2026-12-08.md) и [проверку практики Lab / общего контейнера](../Development/Research-Lab-Learning-Practice-and-Common-Container-Review-2026-12-08.md). Owner уточнил потребность в общем пространстве входа/выхода дел с ответственными. Инструмент, служебный владелец, триггеры и внедрение не приняты; предложенный пилот не активирован.
+
+В Lab есть реальные цепочки «опыт → изменение → применение»: Methodology, язык, ресурсы, волны. В Editorial обнаружена неполная recovery исторических DIST-выводов/библиотек перед новым дизайном. Общая карточка связывает источник, вывод, решение, внедрение и проверку; наличие записи/решения не доказывает применения. Это не новый supervisor или автоматическое назначение ролей. Master продолжает FB/TG независимо от этой разработки.
+
 
 # 4. Карта основных связей
 
@@ -293,7 +306,7 @@ Project Overview различает минимум три измерения:
 - **активность** — работаем ли мы с направлением сейчас → 📡 Operational Panel;
 - **понимание** — какое понимание достигнуто в исторической точке → 📸 Strategic Snapshot.
 
-Snapshot 2026-10-10 остаётся текущим baseline; изменения 11 октября отражаются в living maps и durable working artifacts и сами по себе не требуют переписывать Snapshot.
+Общепроектный Snapshot 09.12.2026 — текущая контрольная точка; Snapshot 10.10 сохранён как исторический. Живые карты удерживают состояния, слепки — понимание на дату. Новый слепок не повышает мандаты ролей.
 
 ---
 
@@ -378,7 +391,7 @@ Project Map не является backlog, roadmap, оргструктурой, 
 - [`../Development/RQ-RL-002-Capability-Fit-v0.1.md`](../Development/RQ-RL-002-Capability-Fit-v0.1.md)
 - [`../Development/Cross-Cycle-Carrier-Transition-Principle-v0.1.md`](../Development/Cross-Cycle-Carrier-Transition-Principle-v0.1.md)
 - [`../Continuity/Snapshot_Index.md`](../Continuity/Snapshot_Index.md)
-- [`../Continuity/Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-10-10.md`](../Continuity/Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-10-10.md)
+- [`../Continuity/Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-12-09.md`](../Continuity/Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-12-09.md)
 
 ---
 
