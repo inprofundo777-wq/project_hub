@@ -1,8 +1,11 @@
 # Research Lab — Strategic Snapshot
 
 **Дата:** 24 сентября 2026  
-**Статус:** CURRENT  
+**Статус:** HISTORICAL  
 **Контрольная точка:** bounded validation complete → Scoped Active / no active research
+
+
+> Навигационная ротация 09.12.2026 по поручению Owner: новая текущая контрольная точка — [09.12.2026](./Research_Lab_Strategic_Snapshot_2026-12-09.md). Исходное понимание и основной текст этого слепка сохранены как история своей даты.
 
 ## 1. Что изменилось после 19 сентября
 
