@@ -2,7 +2,8 @@
 
 **Версия:** v0.4 Candidate  
 **Статус:** 🟡 Working Candidate / Document Stewardship pilot recorded / practical validation partial  
-**Дата редакции:** 10 сентября 2026 — parallel-branch convergence decision
+**Дата редакции:** 10 сентября 2026 — parallel-branch convergence decision  
+**Адресная сверка:** 9 декабря 2026 — квалификация evidence DM-026 без нового решения или смены verdict.
 
 Сохраняет решения роли, потеря которых нарушает continuity, маршрутизацию или границы. Не является журналом всех решений проекта.
 
@@ -578,6 +579,8 @@ Fresh-chat Recovery это частично подтвердил.
 **Основание:** Вывод аудита; практический тест открыт
 
 Завершение задачи, освобождение временной роли и возврат масштаба проверяются отдельно. Сначала определяется масштаб вопроса Owner, затем глубина. DS-01 подтвердил восстановление Project Overview как основной роли в одном свежем контексте; положительный Temporary Role Exit и устойчивость при повторении ещё не доказаны.
+
+**Квалификация 09.12.2026:** предыдущее предложение фиксирует сентябрьское validation state. Позднейшее evidence: [Frame 10.10.2026](../Development/Brainstorms/Cross-System-Formation-Frame-v0.1.md) фиксирует временный Cross-System Formation Lead — Pilot и раздельные Task Exit / Role Exit / Scale Recovery; запись от 10.10.2026 в [Role Activity Log](./Role_Activity_Log.md) сообщает о передаче, освобождении временной роли и возврате масштаба. Это документированный рабочий случай и самоотчёт исходной ветки, а не независимый PASS DS-03, доказанная повторяемость или проверенная получателем передача Research ownership. Исходное различение трёх выходов и статус Working Candidate не меняются.
 
 ## DM-027 — Developmental Awareness
 
