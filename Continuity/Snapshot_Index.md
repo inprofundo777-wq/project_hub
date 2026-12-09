@@ -61,10 +61,10 @@
 | Дата | Направление | Snapshot | Статус | Контрольная точка |
 |---|---|---|---|---|
 | 2026-08-29 | Audience / Discovery | `Snapshots/Audience-Discovery/Audience_Discovery_Strategic_Snapshot_2026-08-29.md` | CURRENT | Analysis → Live Validation |
-| 2026-10-10 | In Profundo / Project-level | `Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-10-10.md` | CURRENT PROJECT BASELINE | operational validation → cross-system architecture / bounded coordination |
+| 2026-12-09 | In Profundo / Project-level | `Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-12-09.md` | CURRENT PROJECT BASELINE | повторяемые локальные циклы / bounded delegation → устойчивое качество и использование опыта |
 | 2026-08-31 | Notion / Content Intelligence | `Snapshots/Notion/Notion_Content_Intelligence_Strategic_Snapshot_2026-08-31.md` | CURRENT | Structured Working Memory → Feedback Loop / Selective Enrichment |
 | 2026-08-31 | Book Project — «Тот, Кто остаётся» | `Snapshots/Books/Tot_Kto_Ostaetsya_Book_Project_Strategic_Snapshot_2026-08-31.md` | CURRENT | Architecture Established → Research Evidence Dependency |
-| 2026-09-24 | Research Lab | `Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-09-24.md` | CURRENT | bounded validation complete → Scoped Active / no active research |
+| 2026-12-09 | Research Lab | `Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-12-09.md` | CURRENT | 13/27 предварительных Stage 0–3; следующая пятёрка Stage 3 assigned / Verification не выполнена |
 | 2026-09-08 | Project Overview | `Snapshots/Project-Overview/Project_Overview_Audit_Correction_Control_Point_2026-09-08.md` | CURRENT / WORKING CANDIDATE | Audit Correction Complete → Operational Use / Open Validation |
 | 2026-09-02 | Дальний содержательный горизонт | `Snapshots/Content-Strategy/Strategic_Content_Horizon_Snapshot_2026-09-02.md` | CURRENT | Architecture Red Team → Capability Test |
 
@@ -103,6 +103,8 @@ Recovery Snapshot сохраняет восстановленную capability. 
 
 | Дата | Направление | Snapshot | Статус | Контрольная точка |
 |---|---|---|---|---|
+| 2026-10-10 | In Profundo / Project-level | `Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-10-10.md` | HISTORICAL PROJECT BASELINE | operational validation → cross-system architecture / bounded coordination |
+| 2026-09-24 | Research Lab | `Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-09-24.md` | HISTORICAL | bounded validation complete → Scoped Active / no active research на ту дату |
 | 2026-09-19 | In Profundo / Project-level | `Snapshots/Project/In_Profundo_Strategic_Snapshot_2026-09-19.md` | HISTORICAL PROJECT BASELINE | System-building / normalization → publication-centered operational validation |
 | 2026-09-19 | Research Lab | `Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-09-19.md` | HISTORICAL | Role System v0.1 → bounded real-work validation |
 | 2026-09-01 | Research Lab | `Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-09-01.md` | HISTORICAL | Capability Established → pre-Role-System validation |
@@ -116,9 +118,9 @@ Research Lab snapshot от 2026-08-21 сохраняется как истори
 
 Текущим входом является:
 
-`Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-09-24.md`
+`Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-12-09.md`
 
-Предыдущие слепки от 19 сентября, 1 сентября и 21 августа сохраняются как historical control points.
+Предыдущие слепки от 24 и 19 сентября, 1 сентября и 21 августа сохраняются как historical control points.
 
 ---
 
@@ -126,7 +128,7 @@ Research Lab snapshot от 2026-08-21 сохраняется как истори
 
     In Profundo / Project-level
     🟢 CURRENT PROJECT BASELINE
-    └── operational validation → cross-system architecture / bounded coordination
+    └── повторяемые локальные циклы / bounded delegation → устойчивое качество и использование опыта
 
     Audience / Discovery
     🟢 CURRENT
@@ -144,8 +146,9 @@ Research Lab snapshot от 2026-08-21 сохраняется как истори
     🟢 CURRENT
     ├── Role System v0.1 — Scoped Active in exact tested uses
     ├── RQ-RL-001 — CLOSED on accepted bounded negative result
-    ├── later project-specific work continues under explicit Owner gates
-    └── previous 2026-09-19, 2026-09-01 and 2026-08-21 snapshots = HISTORICAL
+    ├── IP-001: 13/27 preliminary Stage 0–3; five next Stage 3 assignments
+    ├── scoped delegation D198; Verification / formal close not complete
+    └── previous 2026-09-24, 2026-09-19, 2026-09-01 and 2026-08-21 = HISTORICAL
 
     Book — «Тот, Кто остаётся»
     🟢 CURRENT
@@ -398,7 +401,7 @@ Temporary Cross-System Formation role дала material evidence Role Exit и в
 
 # 12. Текущая картина Continuity
 
-На 2026-10-10 текущим project-level baseline является `In_Profundo_Strategic_Snapshot_2026-10-10.md`. Он фиксирует переход от локальной operational validation к вопросу межсистемных границ и bounded coordination. Для Project Overview текущей отдельной контрольной точкой роли остаётся Audit Correction Control Point от 8 сентября; новый project-level Snapshot не повышает версию роли и не заменяет её permanent documentation.
+На 2026-12-09 текущим project-level baseline является `In_Profundo_Strategic_Snapshot_2026-12-09.md`. Он фиксирует повторяемые локальные циклы, bounded delegation и открытый вопрос возвращения опыта в практику. Snapshot 10.10.2026 сохранён как исторический, его содержание не переписано. Для Project Overview текущей отдельной контрольной точкой роли остаётся Audit Correction Control Point от 8 сентября; новый project-level Snapshot не повышает версию роли и не заменяет её permanent documentation.
 
 Continuity имеет контрольные точки для:
 
@@ -431,3 +434,6 @@ Continuity имеет контрольные точки для:
 > **Permanent Documentation хранит устойчивое устройство capability.**
 
 Индекс нужен только для того, чтобы быстро найти правильную контрольную точку и не восстанавливать историю проекта заново.
+
+
+**Ротация 09.12.2026:** новые общепроектный и Research Lab слепки созданы в рамках прямого поручения Owner о согласованной синхронизации и новых контрольных точках. Статус Current относится к точке восстановления, не повышает зрелость capability и не запускает Learning-пилот, новый этап или корпус. Текущие состояния после этой даты читать по живым картам и последним полномочным решениям.
