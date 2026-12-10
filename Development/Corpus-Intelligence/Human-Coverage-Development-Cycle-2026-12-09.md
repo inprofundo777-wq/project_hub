@@ -5,8 +5,8 @@
 **Основание:** Owner согласовал поэтапную работу и предложил гипотезу: прежний словарь состояний можно не использовать как ограничение; проверить возможность новой модели на опубликованных VIA.  
 **Ведущий содержательной работы:** Strategist в действующем мандате Content Intelligence; этот документ не заменяет установку роли.  
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
-**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE, B/C/D pending. Следующий переход — Coach, §10.2.2**.  
-**Следующий исполнитель:** **Editorial Coach — §10.2.2, interface review и адресное согласование Strategist**. Master preparation A завершена; B/C/D не начаты.  
+**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; Coach interface review и Strategist content agreement COMPLETE; B/C/D pending. Следующий переход — Publication Master, §10.2.5**.  
+**Следующий исполнитель:** **Publication Master — собрать согласованный CS-H2-01 и вернуть Owner одно решение на bounded navigation writes B**. До решения Owner B не исполняется; C/D не начаты.  
 **Последний законченный результат:** Notion pilot выполнен и перечитан — 56 records / 73 relations; 70/70 исходных relations сохранены; verdict PASS, §9.5.12.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
@@ -30,7 +30,8 @@
 - 🟢 Обнаружен разрыв; определён маршрут через Master с сохранением ownership Strategist.
 - 🟢 Подготовлены адресный вход Master, продукты и критерии A–D — §10.
 - 🟢 Master принял поручение и вернул точный Change Set / инструкцию Coach — §10.2.1–10.2.2.
-- ⚪ В разрешённой границе подключены фактические входы ролей и проверена их доступность.
+- 🟢 Coach принял interface с локальным уточнением; Strategist подтвердил content target и шестипольный slice — §10.2.4–10.2.5.
+- ⚪ После одного решения Owner на B в разрешённой границе подключены фактические входы ролей и проверена их доступность.
 - ⚪ Coach/участник восстановил применимое задание по рабочему входу без повторного объяснения Owner.
 
 Шаг 7 не начинается автоматически после записи ссылки. Первый рабочий результат должен показать, что карта помогает принять решение; общая миграция и расширение всё ещё не разрешены. До приёмки следующей ролью подготовка поручения не отмечается как исполнение.
@@ -1298,7 +1299,7 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 |---|---|---|---|---|---|
 | CS-H2-01 / role entries | YES | NO | NO | NO | NO |
 | Coach assignment | YES, ready | YES, этот carrier (не role entry) | NO | NO | NO |
-| Strategist content agreement | requested route only | NO | NO | NO | NO |
+| Strategist content agreement | YES, §10.2.4 | YES, §10.2.5 | YES — content target/slice | NO ACTIVE CASE | NO |
 | Natural case | selection rule only | NO | NO | NO | NO |
 
 **Owner decision:** после Coach/Strategist agreement одно разрешение на bounded navigation writes B; permanent adoption и expansion отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master work COMPLETE — preparation only.** Ownership returned to Coach for interface review; Strategist retains content; Master later verifies B, not operational cycle. No blocker to preparation. Limitation: Strategist canonical standalone package отсутствует; Matrix target требует его согласия. No role-entry writes, no live use, no acceptance claimed. 
@@ -1326,6 +1327,60 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 3. Вернуть `ACCEPT CONTENT / RETURN`, точный текст/изменения Matrix target, достаточность шести полей и применимый slice **только для фактически активированного релевантного случая**, если такой уже есть. При отсутствии случая вернуть `NO ACTIVE CASE / SLICE DEFERRED`, не выдумывать production task. Указать recipient и следующий шаг. Не выполнять Coach, Master или Notion writes.
 
 **Следующий маршрут:** Strategist → согласованный CS-H2-01 к Master для одного решения Owner на B → после разрешения named writers обновляют только свои targets с diff/readback → Master проверяет интерфейс → Coach выбирает один естественный case C. Сейчас записан только этот Coach result в carrier; role-file writes/readback = NO, Matrix write = NO, Strategist acceptance = PENDING, live use = NO. Ownership возвращён Strategist для content agreement; Owner может передать ему одну ссылку на этот раздел.
+
+
+#### 10.2.5. Strategist — content agreement и возврат Master (10.12.2026)
+
+**Verdict:** `ACCEPT CONTENT / NO ACTIVE CASE / SLICE DEFERRED`.
+
+Strategist прочитал §9.4.9, §9.5.12, §10.2.1 и Coach review §10.2.4; отдельно сверил актуальную [Corpus Meaning Matrix](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md). Matrix остаётся v0.2 с исторически определённой границей 35 опубликованных материалов; H2 pilot основан на 42 опубликованных observations и не является скрытым обновлением версии Matrix.
+
+##### 1. Matrix target — ACCEPT с редакционной конкретизацией
+
+После вводной цитаты Matrix допустима следующая **навигационная**, а не миграционная вставка:
+
+> **Смежный ограниченный слой:** [Human Coverage v0.2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md) основан на 42 опубликованных corpus observations; в Notion установлены пять pilot nodes, bounded pilot — PASS. Эта Matrix v0.2 остаётся исторически определённым рабочим слоем 35 опубликованных материалов: H2 не подменяет её и не меняет границу автоматически. При релевантном Source Handoff или verified Final Close Strategist проверяет H2 и предоставляет либо принимает selective six-field slice. Не переносить автоматически все узлы и не считать PX опубликованным coverage.
+
+Формулировка сохраняет различие двух артефактов и двух границ: Matrix v0.2 / 35 и Human Coverage v0.2 / 42 observations. Она не объявляет пять pilot nodes новой постоянной taxonomy, не расширяет Notion и не повышает active/development perspectives до corpus coverage. Запись в Matrix до общего разрешения Owner на B не выполнялась.
+
+##### 2. Шестипольный Source Handoff — ACCEPT
+
+Минимальный slice достаточен:
+
+1. **Human question** — естественный вопрос человека, при наличии evidence дополненный конкретной сценой.
+2. **Published comparators** — только опубликованные и проверенные материалы с VIA/source.
+3. **Existing coverage function** — что корпус уже действительно делает рядом с этим вопросом.
+4. **Do not repeat** — конкретная функция, разрешение или траектория, которую новый материал не должен воспроизводить без нового основания.
+5. **New function / reader promise** — различимое добавление активного материала; до публикации это намерение, а не corpus fact.
+6. **Evidence status / boundary** — явно одно из: `PUBLISHED / VERIFIED COVERAGE`, `ACTIVE / NOT COVERAGE`, `PX / NOT ACTIVATED`; при необходимости — audience или textual boundary.
+
+Этот минимум пригоден для решения Coach и не требует передавать полный neighborhood, историю H1/H2/H3, migration history или strength table. Если одно из полей не влияет на решение, оно получает краткое `NO MATERIAL SIGNAL`, а не искусственное содержание.
+
+##### 3. Verified Close — применимая проверка и возврат
+
+При verified Final Close те же шесть полей используются как **сравнительная рамка**, а не как новая форма VIA. Strategist получает только:
+
+- проверенные public URL, дату и publication/close status;
+- фактический human question и corpus function окончательного опубликованного текста;
+- подтвердилось ли отличие от published comparators и граница «не повторять»;
+- material deviation от обещанной новой функции либо `NO MATERIAL SIGNAL`;
+- итоговый evidence verdict: подтвердить coverage, уточнить узел/границу, оставить active perspective или не обновлять карту.
+
+Selective update допустим только после такого сопоставления. Сам факт Final Close не требует нового узла, relation или изменения Matrix.
+
+##### 4. Активный случай
+
+`NO ACTIVE CASE / SLICE DEFERRED`.
+
+На момент этой проверки нет подтверждённого verified Final Close среди VIA-029/031/032 и нет отдельно авторизованного релевантного Strategy handoff. Поэтому Strategist не формирует фиктивный slice, не назначает production task и не повышает PX-01/PX-02A до coverage. Первый случай выбирается Coach только при естественном trigger по §10.2.2/§10.2.4.
+
+##### 5. Возврат и следующий разрешённый шаг
+
+**Recipient:** Publication Master через текущий carrier.  
+**Согласованный content input:** Matrix insertion выше + шестипольный Source Handoff + verified-close return boundary.  
+**Writes:** только этот Strategist result в carrier; Matrix, role files, Notion и VIA не изменялись.  
+**Следующий шаг:** Master собирает согласованный CS-H2-01 и возвращает Owner одно bounded решение на B. После разрешения named writers меняют только свои согласованные targets с exact diff/readback; Master проверяет связность. До этого live use C не начинается.
+
 
 #### Минимум будущей инструкции Coach
 
