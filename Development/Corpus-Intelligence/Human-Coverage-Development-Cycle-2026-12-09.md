@@ -1304,6 +1304,29 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 **Owner decision:** после Coach/Strategist agreement одно разрешение на bounded navigation writes B; permanent adoption и expansion отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master work COMPLETE — preparation only.** Ownership returned to Coach for interface review; Strategist retains content; Master later verifies B, not operational cycle. No blocker to preparation. Limitation: Strategist canonical standalone package отсутствует; Matrix target требует его согласия. No role-entry writes, no live use, no acceptance claimed. 
 
 
+#### 10.2.4. Editorial Coach — interface review и поручение Strategist (10.12.2026)
+
+**Verdict:** `ACCEPT INTERFACE WITH LOCAL REFINEMENT — COACH REVIEW COMPLETE / CONTENT AGREEMENT PENDING`. Основание: §9.4.9, §9.5.12, §10.1–10.2.2; актуальные Coach README, Constitution, Prompt, Workflow и Checklist; Process Maps VIA-029/031/032; текущий паспорт Corpus Meaning Matrix. Это принятие применимости интерфейса Coach, а не согласие Strategist, разрешение B или свидетельство применения C.
+
+**Проверка CS-H2-01 по Coach targets:**
+
+| Target | Вывод Coach |
+|---|---|
+| README §4 | ACCEPT: точка после самостоятельного восстановления пакета существует; условный trigger и ссылка обнаружимы при activation, без присвоения Content Intelligence. |
+| Workflow §6.2 | ACCEPT для нового VIA, **уточнить для существующего**: §6.2 прямо называется «Когда открывается новый VIA»; ближайшие pilot cases 029/031/032 уже открыты. В согласованный B добавить после списка определения следующего шага в §6.4 короткую проверку: «Если существующий VIA относится к bounded H2 case, перед новым Source/Active Handoff проверить применимый шестипольный Strategist slice и evidence boundary по [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md#10-подключение-h2-к-рабочим-входам--через-publication-master). При отсутствии существенного content input запросить Strategist; не реконструировать Portfolio и не передавать полный neighborhood Editor». Это локальное дополнение к предложенной вставке §6.2, не новая стадия VIA. |
+| Workflow §10.3 | ACCEPT: место Content learning после verified Final Close существует. Factual URL/function/deviation либо NO MATERIAL SIGNAL возвращается Strategist; до публикации coverage не признаётся. |
+| Checklist §9 | ACCEPT: проверка условна и применяется только к VIA, в котором H2 фактически релевантен; она не делает H2 обязательным для каждого материала. |
+
+**Текущий trigger / case:** ни один verified Final Close сейчас не подтверждён Process Map. VIA-029: Publication Preparation `+`, Scheduled/Public Publication `0`, Close `-` — возможный первый случай только после фактической публикации, публичного URL, rendering check и verified Final Close. VIA-031 и VIA-032: independent Reviews `0`, Close `-`; их PX-01/PX-02A relations означают active validation, не опубликованное coverage. Если раньше наступит уже авторизованный релевантный Strategy handoff, он также может стать случаем C по §10.2.2. Это не назначение VIA-029 к публикации и не активация следующего шага.
+
+**Адресное поручение Strategist — content agreement, ответ в этот же carrier:**
+
+1. Прочитать §9.4.9, §9.5.12, §10.2.1 и данный Coach review. Сверить текущую [Corpus Meaning Matrix](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md): паспорт по-прежнему указывает v0.2 / 35 опубликованных материалов, смыслового владельца Strategist и вводную границу; H2 pilot охватывает 42 observations. Подтвердить или вернуть с точной правкой предложенную **навигационную** вставку CS-H2-01 после вводной цитаты. Не подменять 35 на 42 как будто это одна версия и не записывать Matrix до общего разрешения B.
+2. Подтвердить или уточнить минимальный шестипольный slice для релевантного Source Handoff: человеческий вопрос; опубликованные comparators с VIA/source; функция существующего покрытия; что не повторять; новая функция/reader promise; evidence status/boundary. Отделить `PUBLISHED / VERIFIED COVERAGE` от `ACTIVE / NOT COVERAGE` и `PX / NOT ACTIVATED`. Для verified Close определить применимую часть карты и критерий factual/content return. Полный neighborhood, история миграции и strength table в handoff не нужны.
+3. Вернуть `ACCEPT CONTENT / RETURN`, точный текст/изменения Matrix target, достаточность шести полей и применимый slice **только для фактически активированного релевантного случая**, если такой уже есть. При отсутствии случая вернуть `NO ACTIVE CASE / SLICE DEFERRED`, не выдумывать production task. Указать recipient и следующий шаг. Не выполнять Coach, Master или Notion writes.
+
+**Следующий маршрут:** Strategist → согласованный CS-H2-01 к Master для одного решения Owner на B → после разрешения named writers обновляют только свои targets с diff/readback → Master проверяет интерфейс → Coach выбирает один естественный case C. Сейчас записан только этот Coach result в carrier; role-file writes/readback = NO, Matrix write = NO, Strategist acceptance = PENDING, live use = NO. Ownership возвращён Strategist для content agreement; Owner может передать ему одну ссылку на этот раздел.
+
 #### Минимум будущей инструкции Coach
 
 Master подготавливает здесь цельный текст, пригодный для передачи одной ссылкой:
