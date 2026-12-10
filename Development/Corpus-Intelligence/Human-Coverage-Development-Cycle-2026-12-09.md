@@ -7,7 +7,7 @@
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
 **Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; Coach interface review и Strategist content agreement COMPLETE; B/C/D pending. Следующий переход — Publication Master, §10.2.5**.  
 **Следующий исполнитель:** **Publication Master — собрать согласованный CS-H2-01 и вернуть Owner одно решение на bounded navigation writes B**. До решения Owner B не исполняется; C/D не начаты.  
-**Последний законченный результат:** Notion pilot выполнен и перечитан — 56 records / 73 relations; 70/70 исходных relations сохранены; verdict PASS, §9.5.12.  
+**Последний законченный результат:** Coach interface review и Strategist content agreement завершены; Matrix target и шестипольный slice согласованы, активного случая нет — §10.2.4–10.2.5.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
 
@@ -1298,11 +1298,11 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 | Объект | Proposed | Written/readback | Role accepted | Used | Returned |
 |---|---|---|---|---|---|
 | CS-H2-01 / role entries | YES | NO | NO | NO | NO |
-| Coach assignment | YES, ready | YES, этот carrier (не role entry) | NO | NO | NO |
+| Coach assignment | YES, ready | YES, §10.2.4 (не role entry) | YES — interface | NO LIVE USE | YES — Strategist |
 | Strategist content agreement | YES, §10.2.4 | YES, §10.2.5 | YES — content target/slice | NO ACTIVE CASE | NO |
 | Natural case | selection rule only | NO | NO | NO | NO |
 
-**Owner decision:** после Coach/Strategist agreement одно разрешение на bounded navigation writes B; permanent adoption и expansion отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master work COMPLETE — preparation only.** Ownership returned to Coach for interface review; Strategist retains content; Master later verifies B, not operational cycle. No blocker to preparation. Limitation: Strategist canonical standalone package отсутствует; Matrix target требует его согласия. No role-entry writes, no live use, no acceptance claimed. 
+**Owner decision:** Coach/Strategist agreement получено; требуется одно разрешение на bounded navigation writes B. Permanent adoption и expansion рассматриваются отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master preparation A завершена; ownership возвращён Master для сборки окончательного согласованного CS-H2-01 и одного Owner gate на B.** Master позже проверяет B, но не ведёт operational cycle. No role-entry writes, no live use и no active case; это content/interface acceptance, а не доказательство пользы в работе. 
 
 
 #### 10.2.4. Editorial Coach — interface review и поручение Strategist (10.12.2026)
