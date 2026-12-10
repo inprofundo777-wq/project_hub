@@ -1025,10 +1025,32 @@ Read-only проверка 09.12.2026: поиск evidence и In Profundo; чт�
 
 | Участник | Текущее состояние | Следующий результат |
 |---|---|---|
-| Publication Master | Задание подготовлено; доставка/приём не подтверждены | Карточки/паспорта и отчёт Editorial |
+| Publication Master | Получено; первая порция завершена, 4 карточки созданы; охват частичный | [Результат ревизии](#master--результат-ревизии-незавершённых-evidence) |
 | Research Lab Director | Задание подготовлено; доставка/приём не подтверждены | Карточки/паспорта и отчёт Research |
 | Project Overview | Общий вход и договор подготовлены | После возврата — сверить дубли, ownership, общепроектность и очередь дальнейших решений |
 
 **Формат каждого отчёта:** охват/координаты проверки; таблица «дело → GitHub-источник → фактическая стадия → карточка Notion → владелец → следующий шаг»; исключённые существенные кандидаты с причиной; непроверенное/недоступное; краткое наблюдение о цене заполнения. Количество — только по фактическим результатам; не считать события, дела и изменения одной величиной.
 
 Результаты и карточки — общая точка возврата. Owner передаёт по одной адресной ссылке Master и Director; сообщения с результатами не должны требовать пересказа истории. После получения Overview сам читает carrier и базу. Дальнейшие назначения готовят владельцы систем, а не координатор автоматически. На этом этапе не создаются новые расписания и не объявляется действующей постоянная роль.
+
+
+## Master — результат ревизии незавершённых evidence
+
+**10.12.2026. Статус: FIRST CHECKPOINT COMPLETE / 4 CARDS CREATED / REVISION COVERAGE PARTIAL.** Publication Master v0.1, authority §Master — ревизия Editorial. Не новый System Review. Проверена действующая Notion schema и вся текущая выдача базы до записи (только закрытый MOCK-LEARNING-01); присвоены ED-L-001–004 без коллизий. Создание четырёх карточек подтверждено ответом Notion с ID и свойствами. Учебная карточка не изменена.
+
+| Дело | GitHub-источник | Фактическая стадия | Notion | Владелец | Следующий шаг |
+|---|---|---|---|---|---|
+| ED-L-001 FB/TG quality | [§§22–31](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md) | Обе сетки 14–20 сданы; интеграция и synthesis pending | [Карточка](https://app.notion.com/p/4320fb8264458131a843cd4f89775a5d) | Master; Coach ведёт цикл | Свести сетки, завершить консультации и candidate prompts |
+| ED-L-002 Master intent/retrieval | [§29](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Proposals/Role-Reviews/Facebook-Editor-Practice-Alignment-Brainstorm.md#29-master-evidence-recovery--historical-dist-and-owner-intent-capability-2026-12-08) | Диагностика и историческое восстановление выполнены; change set pending | [Карточка](https://app.notion.com/p/4320fb8264458106b768e7dcffda5d7f) | Master | После FB/TG синтеза подготовить targeted change set |
+| ED-L-003 Editorial Product Quality | [PM-DEV Event 014](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Validation-Runs/PM-DEV.md#event-014--publication-role-readiness-final-validation-close) | Readiness закрыта, product validation pending; не активирована | [Карточка](https://app.notion.com/p/4320fb826445815499e0e434076a963c) | Master | Сверить завершённые VIA и достаточность evidence до отдельного назначения |
+| ED-L-004 Coach learning routing | [DEV-001–004](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Development.md) | Документация обновлена, installation PASS; остаточная практическая сверка не установлена | [Карточка](https://app.notion.com/p/4320fb826445812da110fb539dc5acfe) | Coach (приём pending) | Сверить уже выполненные close/routing, вернуть остаточный долг или основание закрытия |
+
+**Охват checkpoint:** Master README/Development, PM-DEV до Event 014, Coach Backlog BL-001–007 и Development DEV-001–004, IDEAS 001–003, Longform/TG Development, joint FB/TG brainstorm до §31, actual FB/TG 14–20 packages, DIST-004 late route; историческая трасса DIST-001–004 и библиотеки из предыдущего вклада. Event 014 имеет приоритет над старыми labels Awaiting Validation. PM-DEV-004 включён в ED-L-001, не отдельный дубль. Обе новые сетки действительно сданы Coach; не считать их опубликованными. 
+
+**Исключено/отложено:** PM-DEV installation и Coach/Longform installation — закрыто Event 014, три non-blocking normalization debts не открывают новый цикл. BL-001–004 не четыре дела, объединены в ED-L-004 только для остаточной сверки. BL-005 Academy, BL-006 Casebook, BL-007 large registries — низкоприоритетные backlog ideas, не подтверждённые активные process defects; BL-006/007 сопоставить с новой общей формой, не создавать дубли. IDEAS 001/002 приняты; IDEA-003 history/branding — другой предмет, Overview при необходимости. DIST-001/002 analytical close не переоткрывать; reach/acquisition unknown не равны дефекту качества. DIST-004 Owner Polish + Publication остаётся историческим operational route; факт позднейшего close не установлен, не превращать его автоматически в Learning case. Общая Learning activation — Overview, не отдельный дублирующий Master case.
+
+**Непроверенное и продолжение:** полный VIA/Portfolio close sweep, позднейшие dispositions DIST-003/004 и прочие role-specific Development, proposals и фактические межролевые receipts ещё требуют сверки. Следующая порция: VIA-014–029 close/learning blocks, Portfolio handoffs и остальные role journals; проверить поздние решения прежде чем создавать новые карточки. ED-L-003/004 могут быть закрыты/уточнены по уже существующему evidence, не назначать повторный тест автоматически. Не заявляю исчерпывающую ревизию. 
+
+**Цена формы:** четыре записи одним batch, без изменения schema. Поля допускают честные стадии, приём, отдельный next action и маршрут в теле. Роль Coach пока не получила карточку; имя не уведомляет ветку. Приоритеты — оценка Master, не новое решение Owner; дата возврата не выдумана, использованы события. Точное время обслуживания и межветочный эффект не измерены.
+
+**Ownership → Project Overview** для сверки первой порции и общего ownership. Master сохраняет дальнейшую ревизию; FB/TG действующий маршрут не изменён. Новых тестов, постоянных prompts или полномочий не активировано.
