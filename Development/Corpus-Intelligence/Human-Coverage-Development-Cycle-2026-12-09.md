@@ -5,8 +5,8 @@
 **Основание:** Owner согласовал поэтапную работу и предложил гипотезу: прежний словарь состояний можно не использовать как ограничение; проверить возможность новой модели на опубликованных VIA.  
 **Ведущий содержательной работы:** Strategist в действующем мандате Content Intelligence; этот документ не заменяет установку роли.  
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
-**Текущий этап:** **пилот этапа 5 — PASS; системное подключение не выполнено. Следующий переход — Master, §10**.  
-**Следующий исполнитель:** **Publication Master — подготовить подключение по §10 после передачи Owner этой ссылки**. Затем Coach и профильные участники получают адресные инструкции по согласованному маршруту. Strategist сохраняет Content Intelligence ownership. Исполнение Master и обновления ролевых входов пока не подтверждены.  
+**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE, B/C/D pending. Следующий переход — Coach, §10.2.2**.  
+**Следующий исполнитель:** **Editorial Coach — §10.2.2, interface review и адресное согласование Strategist**. Master preparation A завершена; B/C/D не начаты.  
 **Последний законченный результат:** Notion pilot выполнен и перечитан — 56 records / 73 relations; 70/70 исходных relations сохранены; verdict PASS, §9.5.12.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
@@ -22,14 +22,14 @@
 | 3. Сравнить с прежним словарём | 🟢 Завершён | 53 соответствия и вариант H2 — §9.3 |
 | 4. Проверить примеры и принять уточнения | 🟢 Завершён в границе §9.4 | Reader/Coach findings, карта v0.2; не доказательство повторяемой пользы |
 | 5. Выполнить ограниченный Notion-пилот | 🟢 PASS в установленной границе | 56 записей / 73 связи, исходные данные сохранены — §9.5.12 |
-| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **Поручение готово в §10; доставка и выполнение Master не подтверждены** |
+| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **Master A COMPLETE — §10.2.1; Coach interface review — §10.2.2** |
 | 7. Использовать и принять решение о дальнейшем развитии | ⚪ Ожидает подключения и подходящего случая | Один естественный случай → результат Strategist → решение Owner |
 
 ### Активный шаг 6 — что именно осталось
 
 - 🟢 Обнаружен разрыв; определён маршрут через Master с сохранением ownership Strategist.
 - 🟢 Подготовлены адресный вход Master, продукты и критерии A–D — §10.
-- ⚪ Master принял поручение и вернул точный Change Set / инструкцию Coach — результата ещё нет.
+- 🟢 Master принял поручение и вернул точный Change Set / инструкцию Coach — §10.2.1–10.2.2.
 - ⚪ В разрешённой границе подключены фактические входы ролей и проверена их доступность.
 - ⚪ Coach/участник восстановил применимое задание по рабочему входу без повторного объяснения Owner.
 
@@ -1219,7 +1219,7 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 ## 10. Подключение H2 к рабочим входам — через Publication Master
 
 **Основание:** Owner 10.12.2026 уточнил маршрут подключения: через Master к Coach и далее по профильным поручениям; Owner не должен помнить за роли о существовании пилота.  
-**Статус:** PREPARED FOR HANDOFF / CONNECTION NOT IMPLEMENTED.  
+**Статус:** A COMPLETE / COACH HANDOFF READY / CONNECTION NOT IMPLEMENTED.  
 **Локальный результат:** bounded pilot PASS §9.5.12 сохраняется.  
 **Открытый переход:** применение не было обеспечено доступным входом/инструкцией; ожидание «первого естественного использования» преждевременно до подключения.  
 **Разбор Overview:** [Development §14](../../Project-Overview/Development.md#14-реальный-сбой-возврата-к-масштабу--h2--10122026).  
@@ -1249,14 +1249,60 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 
 | Шаг | Исполнитель / принимает | Продукт | Условие завершения | Состояние |
 |---|---|---|---|---|
-| A. Спроектировать подключение | Master / Owner для нужного decision; Strategist по смыслу интерфейса | Точный Change Set и готовое поручение Coach; real paths и proposed text | Нет угадываемого входа, владельца или выхода | PREPARED FOR MASTER |
+| A. Спроектировать подключение | Master / Owner для нужного decision; Strategist по смыслу интерфейса | Точный Change Set и готовое поручение Coach; real paths и proposed text | Нет угадываемого входа, владельца или выхода | COMPLETE — §10.2.1; Coach/Strategist agreement pending |
 | B. Подключить согласованные входы | Названные владельцы документов в разрешённой границе / Master проверяет интерфейс | Минимальные навигационные дополнения и условия применения с readback | Роль обнаруживает H2 при релевантной задаче, не читая эту переписку | NOT STARTED |
 | C. Применить в существующем цикле | Coach и необходимые участники; Strategist предоставляет/принимает content slice | Один конкретный случай: задача → использованная часть карты → решение → результат | Нет нового production ради галочки, не изменён закрытый Portfolio, перспектива не выдана за coverage | NOT STARTED |
 | D. Вернуть и оценить | Strategist / Owner; Overview — project delta | Краткий вывод EXPAND / ADJUST / STOP / KEEP PILOT ONLY с основанием | Отмечены польза, ручная нагрузка и шум двойных связей; решение принято либо честно ожидается | NOT STARTED |
 
-#### Место результата Master
+#### 10.2.1. Publication Master — результат A и точный Change Set (10.12.2026)
 
-Не заполнено. Подготовка задания Overview не является выполнением Master или доставкой в другую ветку.
+**Verdict: A COMPLETE — CHANGE SET PREPARED / B NOT STARTED.** Owner активировал именно подготовку §10.1. Прочитаны Master README, Charter, Prompt, Thinking Framework, Operating Model, Project Map, Workflow, Checklist; Coach README, Workflow, Checklist; Role Map, Portfolio 2026-04 и Corpus Meaning Matrix; Current Source §9.4.9 и §9.5.12. Никаких writes вне этого carrier. Pilot PASS сохраняется; readiness/use не заявлены.
+
+**Диагноз:** существующие interfaces достаточны. Master Project Map §3 уже содержит Master → Coach и downstream learning; Coach README §4/§8 — closed upstream handoff и content return; Workflow §6.2 — Source Handoff; §10.2–10.3 — verified Final Close и Content → Strategy. Нет H2 trigger или locator в этих входах. Matrix v0.2 охватывает 35 материалов, H2 — 42; это разные версии/границы, не две конкурирующие текущие таксономии. Portfolio 2026-04 §1.2 прямо фиксирует отсутствие отдельного нормативного Strategist package; tree Editorial не содержит такого каталога. Не создавать вымышленный Strategy README. Действующий Strategist entry — явное назначение, Role Map, рабочий Portfolio и Matrix; Matrix — реальный target согласования. Master не правит Strategy package по старшинству.
+
+**Маршрут:** Master (interface design) → Coach (следующий адресат, interface recovery) ↔ Strategist (согласование content slice и своего Matrix entry) → после согласования и разрешения названные writers → Master readback interface → Coach применяет в естественном авторизованном цикле → только необходимые Editors → Coach factual result → Strategist content acceptance → Owner decision / Overview project delta. Не запускать всю коллегию. Согласование может быть отдельным one-link return в этом carrier; не считать его состоявшимся заранее.
+
+##### Change Set CS-H2-01 — предложенные точные вставки
+
+Все вставки ограничены пилотом до D; не новые permanent нормы. Ссылка H2 во всех вставках: [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md#10-подключение-h2-к-рабочим-входам--через-publication-master). Владелец каждого target проверяет актуальный фрагмент перед записью. Если он изменился, сохранить смысл, вернуть точное отличие. Права записи B должны быть явно подтверждены: §10.1 разрешает сейчас только подготовку. Одно решение Owner на согласованный пакет, не на каждую строку.
+
+| Target / writer | Существующий фрагмент / точка вставки | Предлагаемый текст (добавить, не заменять) |
+|---|---|---|
+| [Master Project_Map.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Master/Project_Map.md), Master | §3 Publication System → downstream learning: «Факты публикации маршрутизируются в Analytics, Strategy, Role Development или System Development.» После абзаца | «Bounded H2 pilot: при системном вопросе о Strategy/Coach handoff или возврате verified Close проверить [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md). Master проверяет доступность интерфейса и возвращает content ownership Strategist; не классифицирует корпус и не расширяет пилот.» |
+| [Coach README.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/README.md), Coach | §4 после «Owner не обязан перечислять пакет вручную.» | «При релевантном вопросе человеческого покрытия, различия/повтора, reader promise либо verified Close материала pilot set открой [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md), §9.4.9, §9.5.12 и §10. Используй только согласованный Strategist slice; отсутствие релевантности не требует дополнительной классификации.» |
+| [Coach Workflow.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Workflow.md), Coach | §6.2 после списка 1–13 (п.8 «формирует Source Handoff») | «В bounded H2 case перед формированием Source Handoff проверить, предоставил ли Strategist применимый шестипольный slice (§10.2.1 [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md)). При отсутствии существенного content input запросить Strategist; не реконструировать Strategy, не переоткрывать Portfolio. Передавать профильному Editor только нужный смысловой вход в действующем Active Handoff.» |
+| [Coach Workflow.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Workflow.md), Coach | §10.3 Content после «В Notion попадает только после признания durable content intelligence.» | «Для релевантного H2 case после verified Final Close передать Strategist публичный URL, фактическую corpus function, material deviation/границу либо NO MATERIAL SIGNAL и краткий use finding (решение, использованные поля, шум/нагрузка). До verified publication — ACTIVE / NOT COVERAGE. Не менять relations или Node Status от имени Coach.» |
+| [Coach Checklist.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Checklist.md), Coach | §9 после «VIA не был заменён параллельным итоговым документом.» | «- [ ] Если применим bounded H2 pilot, проверены источник, Strategist slice, evidence boundary и возврат при verified Close; если неприменим — дополнительный шаг не нужен. [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md).» |
+| [Corpus-Meaning-Matrix.md](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md), Strategist | Паспорт «Текущая граница: 35 опубликованных материалов» и «Смысловой владелец: Стратег»; после вводной цитаты | «Смежный ограниченный H2 pilot: [Human Coverage v0.2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md), 42 опубликованных observations, пять pilot nodes; bounded installation PASS. Matrix v0.2 (35) остаётся исторически определённым рабочим слоем; при релевантном новом handoff/verified Close Strategist проверяет H2 и предоставляет/принимает selective slice. Не переносить автоматически все записи и не считать PX опубликованным coverage.» |
+
+**Trigger coverage:** Master README уже требует Project_Map при diagnostic/redesign; поэтому отдельный дублирующий Master README patch не нужен. Coach README обнаруживает H2 при activation, Workflow задаёт действие при formation и close, Checklist проверяет применимость. Matrix даёт Strategist durable locator. Coach/Strategist могут предложить более короткий эквивалент без потери этих функций; Master проверяет readback. Не менять Constitution, Prompt, VIA template, Portfolio, Notion schema или permanent thresholds. Никакого обязательного H2 поля на каждый VIA. Не переносить migration history, полный neighborhood или strength table в handoff. Если H2 не влияет на решение, обычный цикл продолжается.
+
+##### 10.2.2. Следующая инструкция — Editorial Coach (готова к передаче Owner)
+
+**Request:** принять CS-H2-01, восстановить текущий Coach package, проверить применимость предложенных вставок в README §4, Workflow §6.2/§10.3, Checklist §9. Прочитать §9.4.9, §9.5.12, §10.1 и §10.2.1 этого документа. Не исполнять роль Master или Strategist.
+
+**Canonical entry:** этот документ, §10.2.2. **Current VIA:** не назначается этой инструкцией; проверить актуальные Process Maps 029/031/032 только для определения естественного случая, без изменения. **Allowed writes:** ответ Coach здесь; role-file writes только после согласованного CS и разрешения Owner на B. Не активировать новый VIA, не менять закрытый Portfolio, не редактировать Notion.
+
+1. Вернуть ACCEPT INTERFACE / RETURN с точным material finding по Coach targets. Назвать реальный следующий trigger и возможный существующий case. Подготовить здесь адресное поручение Strategist: подтвердить Matrix insertion и шесть полей; предоставить применимый slice только для реально активированного случая. Передать Owner одну ссылку и имя Strategist, если content acceptance ещё не получено. Не выдавать собственную интерпретацию за согласие Strategist.
+2. После ответа Strategist вернуть Master согласованный CS для одного решения Owner на B. После разрешения каждый writer записывает только свой согласованный target; сохраняет commit/link, exact diff и readback. Master проверяет связность. Coach восстанавливает H2 по README/Workflow без подсказки из чата; Strategist — по своему согласованному входу. Это acceptance/recovery, ещё не use.
+3. **Один естественный case C:** предпочтительно первый из VIA-029/031/032, для которого фактически наступит verified Final Close, либо уже авторизованный релевантный Strategy handoff, если он наступит раньше. Это порядок выбора, не назначение публикации. Если ни одного нет — WAITING FOR NATURAL CASE после B, не создавать production. Для handoff получить от Strategist: (1) человеческий вопрос, (2) опубликованные comparators с VIA/source, (3) функцию существующего покрытия, (4) что не повторять, (5) новую функцию/reader promise, (6) evidence status/boundary. Для Close получить применимую часть карты и сравнить с реально опубликованным текстом. HR-01/HC-07 corpus-grounded не делают active VIA coverage; PX-01/02A active validation, PX-02B development perspective без relations/production. Старая и новая relations сохраняются.
+4. В рамках действующего Process Map передать только необходимый фрагмент: Longform — если активный Draft/Revision требует distinct function; Reader — если нужен независимый reader finding; FB/TG — только если уже назначен релевантный distribution task; при обычном verified Close достаточно Coach + Strategist. Не добавлять reviews ради пилота. Участник пишет обычный результат в действующий carrier, Coach интегрирует, не подменяя verdict.
+5. Вернуть здесь краткий case record со ссылкой на обычный carrier: trigger/date, актуальный VIA/state, slice/source, решение до/после или NO CHANGE, реально использованные поля, ручная нагрузка и шум двойных связей, участники, factual URL/function/deviation при verified Close, content candidate либо NO MATERIAL SIGNAL. Не копировать весь VIA. Если публикация не подтверждена — ACTIVE / NOT COVERAGE, никакого selective coverage update.
+6. Strategist принимает/отклоняет content candidate и фиксирует основание; selective update только в уже разрешённой границе пилота, иначе Owner decision. Coach возвращает interface defect Master, существенный project delta Overview через этот carrier. Strategist формирует рекомендацию EXPAND / ADJUST / STOP / KEEP PILOT ONLY; Owner принимает решение D. Ни одно расширение не следует автоматически.
+
+**Coach Result Contract:** COMPLETE (только текущий bounded этап) / RETURN / BLOCKED / WAITING FOR NATURAL CASE; source, accepted/proposed targets, actual case or dependency, writes/readback if authorized, recipient, next authorized action. Не смешивать A/B/C/D. Следующий адресат сейчас — Coach; после его interface review — Strategist для content agreement. Owner не обязан заново объяснять H2.
+
+##### 10.2.3. Состояние подключения и Master exit
+
+| Объект | Proposed | Written/readback | Role accepted | Used | Returned |
+|---|---|---|---|---|---|
+| CS-H2-01 / role entries | YES | NO | NO | NO | NO |
+| Coach assignment | YES, ready | YES, этот carrier (не role entry) | NO | NO | NO |
+| Strategist content agreement | requested route only | NO | NO | NO | NO |
+| Natural case | selection rule only | NO | NO | NO | NO |
+
+**Owner decision:** после Coach/Strategist agreement одно разрешение на bounded navigation writes B; permanent adoption и expansion отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master work COMPLETE — preparation only.** Ownership returned to Coach for interface review; Strategist retains content; Master later verifies B, not operational cycle. No blocker to preparation. Limitation: Strategist canonical standalone package отсутствует; Matrix target требует его согласия. No role-entry writes, no live use, no acceptance claimed. 
+
 
 #### Минимум будущей инструкции Coach
 
