@@ -5,9 +5,9 @@
 **Основание:** Owner согласовал поэтапную работу и предложил гипотезу: прежний словарь состояний можно не использовать как ограничение; проверить возможность новой модели на опубликованных VIA.  
 **Ведущий содержательной работы:** Strategist в действующем мандате Content Intelligence; этот документ не заменяет установку роли.  
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
-**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; B writes 7/7 COMPLETE, Master readback PASS, independent recovery pending; C/D не начаты**.  
-**Следующий исполнитель:** **Editorial Coach — fresh-context recovery B, §10.2.10**.  
-**Последний законченный результат:** Master final readback 7/7 PASS — §10.2.10.  
+**Текущий этап:** **пилот этапа 5 — PASS. Шаг 6: A COMPLETE, B writes 7/7 COMPLETE, Master readback PASS, Coach recovery PASS. Ожидаются recovery Strategist и приёмка Master. C/D не начаты**.  
+**Следующий исполнитель:** **Strategist — независимый fresh-context recovery B, §10.2.11**.  
+**Последний законченный результат:** Editorial Coach fresh-context recovery PASS — §10.2.11.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
 
@@ -22,7 +22,7 @@
 | 3. Сравнить с прежним словарём | 🟢 Завершён | 53 соответствия и вариант H2 — §9.3 |
 | 4. Проверить примеры и принять уточнения | 🟢 Завершён в границе §9.4 | Reader/Coach findings, карта v0.2; не доказательство повторяемой пользы |
 | 5. Выполнить ограниченный Notion-пилот | 🟢 PASS в установленной границе | 56 записей / 73 связи, исходные данные сохранены — §9.5.12 |
-| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **CS-H2-01 согласован и собран — §10.2.6; Owner gate B пройден; writes 7/7 и Master readback PASS; recovery §10.2.10** |
+| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **CS-H2-01 согласован и записан (7/7), Master readback и Coach recovery PASS. Следом recovery Strategist (§10.2.11) и приёмка B Master** |
 | 7. Использовать и принять решение о дальнейшем развитии | ⚪ Ожидает подключения и подходящего случая | Один естественный случай → результат Strategist → решение Owner |
 
 ### Активный шаг 6 — что именно осталось
@@ -36,7 +36,9 @@
 - 🟢 Coach записал и перечитал пять своих targets — §10.2.8.
 - 🟢 Strategist записал и перечитал Matrix target; B writes 7/7 — §10.2.9.
 - 🟢 Master final readback 7/7 PASS — §10.2.10.
-- ⚪ Независимый recovery подтверждает восстановление применимого задания по рабочему входу без повторного объяснения Owner.
+- 🟢 Независимый recovery Coach — PASS, пояснения Owner не потребовались (§10.2.11).
+- 🟡 Независимый recovery Strategist — следующий адресный переход (§10.2.11).
+- ⚪ Master принимает B по двум результатам recovery.
 
 Шаг 7 не начинается автоматически после записи ссылки. Первый рабочий результат должен показать, что карта помогает принять решение; общая миграция и расширение всё ещё не разрешены. До приёмки следующей ролью подготовка поручения не отмечается как исполнение.
 
@@ -1254,8 +1256,8 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 
 | Шаг | Исполнитель / принимает | Продукт | Условие завершения | Состояние |
 |---|---|---|---|---|
-| A. Спроектировать подключение | Master / Owner для нужного decision; Strategist по смыслу интерфейса | Точный Change Set и готовое поручение Coach; real paths и proposed text | Нет угадываемого входа, владельца или выхода | COMPLETE — §10.2.1; Coach/Strategist agreement pending |
-| B. Подключить согласованные входы | Названные владельцы документов в разрешённой границе / Master проверяет интерфейс | Минимальные навигационные дополнения и условия применения с readback | Роль обнаруживает H2 при релевантной задаче, не читая эту переписку | NOT STARTED |
+| A. Спроектировать подключение | Master / Owner для нужного decision; Strategist по смыслу интерфейса | Точный Change Set и готовое поручение Coach; real paths и proposed text | Нет угадываемого входа, владельца или выхода | COMPLETE — проект §10.2.1, согласование Coach/Strategist §10.2.4–10.2.6 |
+| B. Подключить согласованные входы | Названные владельцы документов в разрешённой границе / Master проверяет интерфейс | Минимальные навигационные дополнения и условия применения с readback | Обе роли независимо восстанавливают применимый интерфейс без пояснений Owner, Master принимает B | OPEN — writes 7/7, Master readback PASS (§10.2.10), Coach recovery PASS (§10.2.11). Ожидаются Strategist и приёмка Master |
 | C. Применить в существующем цикле | Coach и необходимые участники; Strategist предоставляет/принимает content slice | Один конкретный случай: задача → использованная часть карты → решение → результат | Нет нового production ради галочки, не изменён закрытый Portfolio, перспектива не выдана за coverage | NOT STARTED |
 | D. Вернуть и оценить | Strategist / Owner; Overview — project delta | Краткий вывод EXPAND / ADJUST / STOP / KEEP PILOT ONLY с основанием | Отмечены польза, ручная нагрузка и шум двойных связей; решение принято либо честно ожидается | NOT STARTED |
 
@@ -1505,6 +1507,47 @@ Owner gate на весь B уже дан в §10.2.7; повторное раз�
 ##### Следующая инструкция — Editorial Coach: независимый fresh-context recovery B
 
 Owner передаёт эту ссылку в свежую ветку Coach, не участвовавшую в записи CS-H2-01. Использовать обычный Coach README как рабочий вход; без подсказки о расположении H2 в ролевых файлах восстановить trigger, источник, шесть полей, границы нового/существующего VIA, verified Close и возврат Strategist. Затем сопоставить с §10.2.6 и вернуть сюда PASS / RETURN с фактическим маршрутом чтения, недостающими данными и необходимостью Owner explanations. Не имитировать production и не менять role files. Подготовить здесь аналогичное поручение свежему Strategist: начать с действующего Portfolio/Matrix entry, восстановить selective slice и границы coverage, вернуть результат Master. Если независимость недостижима, явно указать BLOCKED, не выдавать self-readback за recovery. После двух результатов Master принимает B; только затем Coach выбирает естественный C по §10.2.2, либо WAITING FOR NATURAL CASE. Не требовать нового разрешения B; C/D не активированы этим поручением. Ownership → Coach для recovery, затем Strategist → Master.
+
+#### 10.2.11. Editorial Coach — независимый recovery B и передача Strategist (11.12.2026)
+
+**Вердикт — `PASS — COACH FRESH-CONTEXT RECOVERY B`.** Coach восстановил применимый маршрут в отдельной свежей ветке, которая не участвовала в записи CS-H2-01. Входом был обычный Coach README в `main`. Пояснения Owner не потребовались.
+
+**Фактический маршрут чтения до сверки**
+
+| № | Источник и просмотренный участок | Blob |
+|---|---|---|
+| 1 | [Coach README](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/README.md), §4–6 и §8. Рабочий trigger и ссылка Current H2 pilot | `39e8b1ff8da5459b70b6ecc01f52dd0fb6314943` |
+| 2 | Этот документ, §9.4.9, §9.5.12 и вводная §10. Правила применения, установленный pilot set и границы | `83682ff6a654e6cc5b66ebc6273a6c2341fb5130` |
+| 3 | [Coach Workflow](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Workflow.md), §6.1–6.5, §7.2 и §10.1–10.5. Новый и существующий VIA, Handoffs, verified Final Close и возврат | `6ba94e43f48ab10bce33c533fdf69fdac11b7be5` |
+| 4 | [Coach Prompt](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Prompt.md), заголовки и поиск H2 без совпадений | `b0b570c54e002890be686bd994883e2ed0033a46` |
+| 5 | [Coach Checklist](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Coach/Checklist.md), §9. Условная проверка источника, slice, evidence boundary и возврата | `d230df820d0da3e480fed3cd7c49b3297582f0de` |
+| 6 | [VIA README](https://github.com/inprofundo777-wq/editorial_system/blob/main/VIA/README.md), §5, §18, §20 и §22.2 | `cf72c366424e3bef98aa8734daa589de53225e7e` |
+| 7 | [VIA Template](https://github.com/inprofundo777-wq/editorial_system/blob/main/Templates/VIA-YYYY-NNN.md), Source и §8 | `baf93b563c11b3ea22c8e801efccf0129804dd79` |
+| 8 | [Corpus Meaning Matrix](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md), паспорт и §5–6 | `282c68b2e3897c0e9dd9f7fbe4413ca973525829` |
+| 9 | Этот документ, §9.4.1–9.4.5. Рабочие примеры, по которым восстановлены шесть полей | тот же blob, что в п. 2 |
+
+До открытия §10.2.6 Coach зафиксировал следующие правила.
+
+- **Trigger и источник.** При релевантном вопросе покрытия, отличия или повтора, reader promise либо verified Close материала pilot set открыть Current H2 pilot из Coach README. Без релевантного сигнала классификация не требуется.
+- **Шесть полей Strategist.** Человеческий вопрос, опубликованные comparators с VIA/source, функция существующего покрытия, что не повторять, новая функция / reader promise, статус и граница evidence. Применимые статусы — `PUBLISHED / VERIFIED COVERAGE`, `ACTIVE / NOT COVERAGE`, `PX / NOT ACTIVATED`.
+- **Новый и существующий VIA.** По Workflow §6.2 проверить применимый slice до формирования Source Handoff нового VIA. По §6.4 для существующего VIA проверить slice и evidence boundary до нового Source/Active Handoff. Существенный недостающий content input запросить у Strategist. В действующий Active Handoff передать только фрагмент, нужный профильному Editor. Portfolio остаётся закрытым.
+- **Verified Close и возврат.** После проверки публикации, публичного URL, rendering и Final Close вернуть Strategist public URL, фактическую corpus function, material deviation или границу либо `NO MATERIAL SIGNAL`, а также use finding о решении, использованных полях, шуме и нагрузке. До подтверждения публикации материал остаётся `ACTIVE / NOT COVERAGE`. Strategist принимает решение по content update, relations и Node Status.
+
+**Сверка с договором.** После фиксации Coach открыл §10.2.6, затем §10.2.5 и проверил ссылку на §10.2.1. Пять Coach-вставок и вставка Matrix на согласованных границах. §10.2.5 уточняет состав factual return: дата и publication/close status вместе с проверенным URL, фактический human question, результат сопоставления с published comparators и границей «не повторять», отклонение от reader promise или `NO MATERIAL SIGNAL`, evidence verdict для решения Strategist.
+
+**Замечание для Master.** Workflow §6.2 отсылает к §10.2.1, где нет полного списка шести полей. Полный договор находится в §10.2.5, указанном в §10.2.6. Это добавило навигационный шаг. Через обычный вход Coach восстановил применимое задание без объяснений Owner, поэтому вердикт PASS. Role files в recovery не редактировались.
+
+**Граница проверки.** При навигации Coach увидел строку общего статуса B и исторические findings исходной модели в §9.4.8–9.4.9. До фиксации реконструкции согласованный CS-H2-01 и журналы записи/readback B не использовались. Для естественного случая ещё понадобятся фактический Strategist slice и, при Close, проверенные данные публикации. Production не имитировался. Запись ограничена этим документом. B открыт до recovery Strategist и приёмки Master, C/D не начаты.
+
+##### Следующая инструкция — Strategist: независимый fresh-context recovery B
+
+**Адресат — свежая ветка Strategist, не участвовавшая в согласовании или записи CS-H2-01.** Начни с действующей [Corpus Meaning Matrix](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md). Для проверки upstream authority используй закрытый [Content Portfolio 2026-04](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Portfolios/Content-Portfolio-2026-04.md) и действующую [карту ролей](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/README.md), если это нужно. Сначала пройди по рабочей навигации и зафиксируй выводы. Затем сверяй их с §10.2.6. До сверки не используй recovery Coach, прежние согласования и журналы записи как подсказки.
+
+1. Восстанови, когда H2 применим к Source Handoff и verified Final Close, кто предоставляет или принимает selective slice, какие шесть полей нужны и когда уместен `NO MATERIAL SIGNAL`.
+2. Восстанови границы Matrix и H2, статусы evidence, условие признания опубликованного coverage и предел selective update. Проверь, что закрытый Portfolio сам по себе не активирует VIA. Дай точную ссылку и формулировку, если обнаружится разрыв маршрута или полномочий.
+3. Верни **Publication Master** в этом документе один результат с вердиктом `PASS` или `RETURN`. Укажи фактический порядок чтения с путями и секциями, что было восстановлено до сверки, чего не хватило и потребовались ли объяснения Owner. Если свежий контекст недоступен, верни `BLOCKED`. Настоящий content slice требуется только в отдельно активированном релевантном случае. Запись ограничена результатом recovery в этом carrier.
+
+После возврата Master принимает B по двум независимым результатам. После приёмки B Coach выбирает один естественный C по §10.2.2 либо фиксирует `WAITING FOR NATURAL CASE`. Вопрос совместимости Portfolio, VIA, шаблонов и протоколов остаётся открытым для D по §10.4.
 
 #### Минимум будущей инструкции Coach
 
