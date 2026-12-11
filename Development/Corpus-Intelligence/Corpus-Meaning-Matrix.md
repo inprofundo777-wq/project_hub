@@ -10,6 +10,8 @@
 
 > Матрица хранит текущее понимание корпуса. Она не является новой системой рубрик, очередью публикаций или обязательной классификацией каждой статьи.
 
+**Смежный ограниченный слой:** [Human Coverage v0.2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md) основан на 42 опубликованных corpus observations; в Notion установлены пять pilot nodes, bounded pilot — PASS. Эта Matrix v0.2 остаётся исторически определённым рабочим слоем 35 опубликованных материалов: H2 не подменяет её и не меняет границу автоматически. При релевантном Source Handoff или verified Final Close Strategist проверяет H2 и предоставляет либо принимает selective six-field slice. Не переносить автоматически все узлы и не считать PX опубликованным coverage.
+
 ## 1. Как читать состояния
 
 ### Зрелость территории
