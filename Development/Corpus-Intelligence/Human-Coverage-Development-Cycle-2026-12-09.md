@@ -5,9 +5,9 @@
 **Основание:** Owner согласовал поэтапную работу и предложил гипотезу: прежний словарь состояний можно не использовать как ограничение; проверить возможность новой модели на опубликованных VIA.  
 **Ведущий содержательной работы:** Strategist в действующем мандате Content Intelligence; этот документ не заменяет установку роли.  
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
-**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; Coach interface review и Strategist content agreement COMPLETE; B/C/D pending. Следующий переход — Coach B implementation, §10.2.7**.  
-**Следующий исполнитель:** **Editorial Coach — B implementation, §10.2.7**. Owner разрешил B; Master target записан и проверен; C/D не начаты.  
-**Последний законченный результат:** Coach interface review и Strategist content agreement завершены; Matrix target и шестипольный slice согласованы, активного случая нет — §10.2.4–10.2.5.  
+**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; B writes 7/7 COMPLETE, итоговая проверка Master pending; C/D не начаты**.  
+**Следующий исполнитель:** **Publication Master — итоговый readback всех семи вставок и проверка доступности интерфейса B, §10.2.9**.  
+**Последний законченный результат:** Strategist внёс единственную согласованную Matrix insertion и выполнил readback PASS — §10.2.9.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
 
@@ -33,8 +33,10 @@
 - 🟢 Coach принял interface с локальным уточнением; Strategist подтвердил content target и шестипольный slice — §10.2.4–10.2.5.
 - 🟢 Master собрал окончательный согласованный CS-H2-01 — §10.2.6.
 - 🟢 Owner разрешил B; Master Project Map записан и проверен — §10.2.7.
-- ⚪ После одного решения Owner на B в разрешённой границе подключены фактические входы ролей и проверена их доступность.
-- ⚪ Coach/участник восстановил применимое задание по рабочему входу без повторного объяснения Owner.
+- 🟢 Coach записал и перечитал пять своих targets — §10.2.8.
+- 🟢 Strategist записал и перечитал Matrix target; B writes 7/7 — §10.2.9.
+- ⚪ Master выполняет итоговый readback семи вставок и проверку доступности интерфейса B.
+- ⚪ Независимый recovery подтверждает восстановление применимого задания по рабочему входу без повторного объяснения Owner.
 
 Шаг 7 не начинается автоматически после записи ссылки. Первый рабочий результат должен показать, что карта помогает принять решение; общая миграция и расширение всё ещё не разрешены. До приёмки следующей ролью подготовка поручения не отмечается как исполнение.
 
@@ -1299,12 +1301,12 @@ Active VIA не повышены до verified coverage. `Node Status` сохр�
 
 | Объект | Proposed | Written/readback | Role accepted | Used | Returned |
 |---|---|---|---|---|---|
-| CS-H2-01 / role entries | YES | NO | NO | NO | NO |
-| Coach assignment | YES, ready | YES, §10.2.4 (не role entry) | YES — interface | NO LIVE USE | YES — Strategist |
-| Strategist content agreement | YES, §10.2.4 | YES, §10.2.5 | YES — content target/slice | NO ACTIVE CASE | NO |
+| CS-H2-01 / role entries | YES | YES — 7/7 writer readback | Writers PASS; Master final pending | NO LIVE USE | YES — Master |
+| Coach assignment | YES, ready | YES, §10.2.4 и пять targets §10.2.8 | YES — interface | NO LIVE USE | YES — Strategist |
+| Strategist content agreement | YES, §10.2.4 | YES, §10.2.5 и Matrix §10.2.9 | YES — content target/slice | NO ACTIVE CASE | YES — Master |
 | Natural case | selection rule only | NO | NO | NO | NO |
 
-**Owner decision:** Coach/Strategist agreement получено; требуется одно разрешение на bounded navigation writes B. Permanent adoption и expansion рассматриваются отдельно после D. Не требуется новое решение о содержании H2 или разрешение на каждое безопасное чтение. **Master preparation A завершена; ownership возвращён Master для сборки окончательного согласованного CS-H2-01 и одного Owner gate на B.** Master позже проверяет B, но не ведёт operational cycle. No role-entry writes, no live use и no active case; это content/interface acceptance, а не доказательство пользы в работе. 
+**Owner decision:** bounded navigation writes B были разрешены в §10.2.7 и выполнены всеми named writers: Master 1/7, Coach 5/7, Strategist 1/7. **Ownership возвращён Master для итогового readback и проверки доступности интерфейса B.** B остаётся OPEN до этой проверки и независимого recovery; live use C, permanent adoption и expansion не начаты. No active case; выполненная запись ещё не доказывает полезность карты в работе. 
 
 
 #### 10.2.4. Editorial Coach — interface review и поручение Strategist (10.12.2026)
@@ -1472,6 +1474,28 @@ Owner gate на весь B уже дан в §10.2.7; повторное раз�
 После записи перечитай полный файл; в этом carrier укажи exact diff, commit, readback и результат. Верни Master одну ссылку для итоговой проверки всех семи вставок и доступности интерфейса B. Не меняй VIA, Portfolio, Notion или ролевые файлы Coach; C/D не активировать. Шестипольный content slice предоставляется только при фактически активированном релевантном случае.
 
 **Состояние:** Master 1/7 PASS; Coach 5/7 PASS; Strategist 1/7 pending. Общий B OPEN, итоговая проверка Master и независимый recovery pending; C/D not started. Ownership → Strategist для своего Matrix target; затем → Master для final B readback.
+
+
+#### 10.2.9. Strategist — B: Matrix insertion и возврат Master (11.12.2026)
+
+**Verdict:** `STRATEGIST B TARGET COMPLETE / READBACK PASS`.
+
+Перед записью актуальная Matrix перечитана полностью: согласованная вставка отсутствовала, точка после вводной цитаты существовала один раз, material conflict не обнаружен. Паспорт Matrix сохранял v0.2, границу 35 опубликованных материалов и ownership Strategist.
+
+**[Corpus-Meaning-Matrix.md](https://github.com/inprofundo777-wq/project_hub/blob/053b7a4920735c64d931dfec5d8d5e6840ddf6b1/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md)** — commit `053b7a4920735c64d931dfec5d8d5e6840ddf6b1`; readback blob `282c68b2e3897c0e9dd9f7fbe4413ca973525829`; полный файл перечитан после записи.
+
+После вводной цитаты добавлено ровно:
+
+```diff
++ **Смежный ограниченный слой:** [Human Coverage v0.2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md) основан на 42 опубликованных corpus observations; в Notion установлены пять pilot nodes, bounded pilot — PASS. Эта Matrix v0.2 остаётся исторически определённым рабочим слоем 35 опубликованных материалов: H2 не подменяет её и не меняет границу автоматически. При релевантном Source Handoff или verified Final Close Strategist проверяет H2 и предоставляет либо принимает selective six-field slice. Не переносить автоматически все узлы и не считать PX опубликованным coverage.
+```
+
+**Readback:** точная строка присутствует один раз; `Текущая граница: 35 опубликованных материалов` и `Смысловой владелец: Стратег` сохранены; защита `не считать PX опубликованным coverage` присутствует; версия Matrix не изменена. Других изменений файла не выполнялось.
+
+**Scope:** Matrix target 1/1 завершён. VIA, Portfolio, Notion и файлы Coach не изменялись; шестипольный slice не создавался, поскольку активного релевантного случая нет; C/D не активированы.
+
+**Return:** Master получает этот carrier для итоговой проверки всех семи вставок и доступности интерфейса B. Состояние после возврата: Master 1/7 PASS; Coach 5/7 PASS; Strategist 1/7 PASS; writers total 7/7; **B OPEN — MASTER FINAL READBACK / INDEPENDENT RECOVERY PENDING**.
+
 
 #### Минимум будущей инструкции Coach
 
