@@ -5,8 +5,8 @@
 **Основание:** Owner согласовал поэтапную работу и предложил гипотезу: прежний словарь состояний можно не использовать как ограничение; проверить возможность новой модели на опубликованных VIA.  
 **Ведущий содержательной работы:** Strategist в действующем мандате Content Intelligence; этот документ не заменяет установку роли.  
 **Project Overview:** подготовка общего рабочего документа, фиксация границ, continuity и межсистемного результата.  
-**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; Coach interface review и Strategist content agreement COMPLETE; B/C/D pending. Следующий переход — Owner gate B, §10.2.6**.  
-**Следующий исполнитель:** **Owner — единое разрешение B по §10.2.6; затем Publication Master**. Согласованный CS-H2-01 готов; B/C/D не начаты.  
+**Текущий этап:** **пилот этапа 5 — PASS; шаг 6 A COMPLETE; Coach interface review и Strategist content agreement COMPLETE; B/C/D pending. Следующий переход — Coach B implementation, §10.2.7**.  
+**Следующий исполнитель:** **Editorial Coach — B implementation, §10.2.7**. Owner разрешил B; Master target записан и проверен; C/D не начаты.  
 **Последний законченный результат:** Coach interface review и Strategist content agreement завершены; Matrix target и шестипольный slice согласованы, активного случая нет — §10.2.4–10.2.5.  
 **Единая точка входа:** этот документ; изменения и результаты этапов сохраняются здесь.  
 **Рабочая формула запуска:** «Выполни текущий этап по документу». Достаточно также передать саму ссылку: читать паспорт, §1–3, активное задание и принятый предыдущий результат.
@@ -22,7 +22,7 @@
 | 3. Сравнить с прежним словарём | 🟢 Завершён | 53 соответствия и вариант H2 — §9.3 |
 | 4. Проверить примеры и принять уточнения | 🟢 Завершён в границе §9.4 | Reader/Coach findings, карта v0.2; не доказательство повторяемой пользы |
 | 5. Выполнить ограниченный Notion-пилот | 🟢 PASS в установленной границе | 56 записей / 73 связи, исходные данные сохранены — §9.5.12 |
-| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **CS-H2-01 согласован и собран — §10.2.6; ожидается Owner gate B** |
+| **6. Подключить к рабочим входам через Master** | **🟡 Открытый следующий переход** | **CS-H2-01 согласован и собран — §10.2.6; Owner gate B пройден; Master target COMPLETE; Coach §10.2.7** |
 | 7. Использовать и принять решение о дальнейшем развитии | ⚪ Ожидает подключения и подходящего случая | Один естественный случай → результат Strategist → решение Owner |
 
 ### Активный шаг 6 — что именно осталось
@@ -32,6 +32,7 @@
 - 🟢 Master принял поручение и вернул точный Change Set / инструкцию Coach — §10.2.1–10.2.2.
 - 🟢 Coach принял interface с локальным уточнением; Strategist подтвердил content target и шестипольный slice — §10.2.4–10.2.5.
 - 🟢 Master собрал окончательный согласованный CS-H2-01 — §10.2.6.
+- 🟢 Owner разрешил B; Master Project Map записан и проверен — §10.2.7.
 - ⚪ После одного решения Owner на B в разрешённой границе подключены фактические входы ролей и проверена их доступность.
 - ⚪ Coach/участник восстановил применимое задание по рабочему входу без повторного объяснения Owner.
 
@@ -1404,6 +1405,23 @@ Selective update допустим только после такого сопо�
 **Следующий адресат после разрешения — Publication Master:** выполнить собственную вставку, записать readback и подготовить одну ссылку Coach на его три файла; Coach после своего результата передаёт Strategist для Matrix; Strategist возвращает Master для итоговой проверки B. Master проверяет все семь вставок и доступность источника, Coach/Strategist подтверждают recovery по своим рабочим входам; затем Coach ждёт естественного C по §10.2.2. Не считать согласование или readback live use. D остаётся отдельным решением Owner.
 
 **Состояние:** A и оба согласования COMPLETE; consolidated CS READY; B writes NO, recovery NO, C NO ACTIVE CASE по последнему подтверждённому ответу, D NOT STARTED. Ownership сейчас Owner для одного gate; после разрешения Master. 
+
+
+#### 10.2.7. Publication Master — B: запись и передача Coach (11.12.2026)
+
+**Owner gate B: AUTHORIZED** — явное разрешение Owner от 11.12.2026 на согласованный CS-H2-01 §10.2.6. **Master B target: COMPLETE / READBACK PASS.**
+
+[Project_Map.md](https://github.com/inprofundo777-wq/editorial_system/blob/main/Editors/Master/Project_Map.md), §3 downstream learning: после существующего абзаца добавлен ровно один абзац, без удаления или иных изменений:
+
+> Bounded H2 pilot: при системном вопросе о Strategy/Coach handoff или возврате verified Close проверить [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md). Master проверяет доступность интерфейса и возвращает content ownership Strategist; не классифицирует корпус и не расширяет пилот.
+
+Commit: `4a6a4fb8568f78888169ef73c16aa97ec92bcbda`. [Зафиксированная версия](https://github.com/inprofundo777-wq/editorial_system/blob/4a6a4fb8568f78888169ef73c16aa97ec92bcbda/Editors/Master/Project_Map.md). Полное содержание перечитано и совпадает с ожидаемым. Это запись навигации, не доказательство recovery или live use.
+
+##### Следующая инструкция — Editorial Coach: B implementation
+
+Прочитай §10.2.6 и §10.2.7. Owner уже разрешил весь bounded B; повторного разрешения не требуется. Перечитай актуальные README, Workflow, Checklist и внеси ровно пять согласованных вставок: README §4; Workflow §6.2, §6.4, §10.3 (одним обновлением); Checklist §9. Используй точный текст таблицы §10.2.6. Проверь отсутствие дублей и material conflict; при конфликте останови соответствующий target и верни Master. Для каждого файла запиши exact diff, commit и readback в этот carrier. Проверь возможность обнаружить H2 через рабочие входы; не выдавай собственный readback за независимый fresh-context recovery. Подготовь адресную инструкцию Strategist на единственную согласованную вставку Matrix по §10.2.6 и возврат Master для итоговой проверки B. Не изменяй VIA, Portfolio, Notion, Prompt или другие документы; C не активировать до завершения B. Верни одну ссылку Owner для передачи Strategist. 
+
+**Статус:** Master 1/7 вставок записана и проверена; Coach 5/7 pending; Strategist 1/7 pending; общий B OPEN, recovery pending, C/D not started. Ownership → Coach. 
 
 #### Минимум будущей инструкции Coach
 
