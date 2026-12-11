@@ -1590,6 +1590,24 @@ Owner передаёт эту ссылку в свежую ветку Coach, н�
 
 B принят. Выполни §10.2.2 пп.3–6 и §10.2.5 с учётом §10.4. Перечитай актуальные Process Maps VIA-029/031/032 и доступные уже авторизованные Strategy handoffs; выбери первый фактически наступивший релевантный verified Final Close либо ранее наступивший авторизованный handoff. Если такого нет, запиши WAITING FOR NATURAL CASE, конкретную зависимость и условие возобновления; не создавай production ради теста. При наличии случая запроси у Strategist только применимый slice, используй обычный carrier и только необходимых участников, верни case record и фактическую пользу/NO CHANGE, нагрузку, шум, evidence boundary и content candidate/NO MATERIAL SIGNAL. Отдельно укажи, проверен ли upstream Portfolio или только downstream. Strategist принимает content return и формирует D recommendation; Master проверяет interface findings и §10.4/NAV-H2-01; Overview получает существенный project delta. Не менять закрытый Portfolio, шаблоны, протоколы или постоянные нормы; не расширять пилот. Результат и следующий адресный handoff записать здесь. Ownership → Coach. C открыт для выбора естественного случая; live use ещё не подтверждён, D not started.
 
+#### 10.2.14. Editorial Coach — выбор естественного случая C (11.12.2026)
+
+**Verdict:** `WAITING FOR NATURAL CASE — C NOT USED`. После принятия B §10.2.13 перечитаны текущие Process Maps [VIA-029](https://github.com/inprofundo777-wq/editorial_system/blob/main/VIA/2026/VIA-2026-029.md), [VIA-031](https://github.com/inprofundo777-wq/editorial_system/blob/main/VIA/2026/VIA-2026-031.md), [VIA-032](https://github.com/inprofundo777-wq/editorial_system/blob/main/VIA/2026/VIA-2026-032.md), их Source/Owner Actions и закрытые [Portfolio 2026-03](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Portfolios/Content-Portfolio-2026-03.md) и [Portfolio 2026-04](https://github.com/inprofundo777-wq/editorial_system/blob/main/Development/Portfolios/Content-Portfolio-2026-04.md). Проверен ранее принятый Strategist verdict §10.2.5 `NO ACTIVE CASE / SLICE DEFERRED`; нового авторизованного релевантного Strategy handoff в этих рабочих источниках нет. Закрытые Portfolio handoffs уже были использованы для formation существующих VIA и не становятся новым случаем C задним числом.
+
+| Возможный case | Фактическое состояние Process Map | Disposition |
+|---|---|---|
+| VIA-029 | Publication Preparation `+`; Scheduled / Public Publication `0`; Close `-`. Owner должен вернуть статус, дату и публичный URL после Blogger placement. | Первый возможный verified Final Close, **ещё не наступил**. Не считать URL/coverage подтверждёнными. |
+| VIA-031 | Required Independent Reviews и Reader Review `0`; Coach Integrated Review, Publication и Close `-`. | Не case C сейчас. PX-01 остаётся active validation. |
+| VIA-032 | Required Independent Reviews и Reader Review `0`; Coach Integrated Review, Publication и Close `-`. | Не case C сейчас. PX-02A остаётся active validation; PX-02B не активирован. |
+
+**Условие возобновления:** первый фактически наступивший релевантный verified Final Close одного из 029/031/032 (публичный URL, фактическое отображение и закрытие по VIA) **или** новый отдельно авторизованный релевантный Strategy handoff, если он наступит раньше. Coach тогда перечитывает текущий VIA/Process Map, запрашивает у Strategist только применимый шестипольный slice либо close comparison, использует обычный carrier и возвращает здесь case record по §10.2.2 пп.3–6. Факт `0` в Publication VIA-029 сам по себе не является verified Close. Новый VIA или дополнительный Editor ради H2 не назначается.
+
+**§10.4 / граница проверки:** исторический upstream Portfolio → Source Handoff в VIA-029/031/032 доступен, но end-to-end применение H2 к нему и downstream Close → Strategist ещё не проверены. Отсутствие material defect в структуре этих документов сейчас не доказывает практическую достаточность Portfolio/Template/Protocol. NAV-H2-01 и обязательная disposition §10.4 остаются OPEN для D после реального C.
+
+**Case record сейчас:** active trigger — NO; Strategist slice — DEFERRED; участники live case — NONE; решение с H2 — NO CHANGE / NOT TESTED; ручная нагрузка и шум двойных relations — NOT OBSERVED; factual URL/function/deviation — NOT VERIFIED; content candidate — NONE, без утверждения `NO MATERIAL SIGNAL` об опубликованном тексте. Coverage не обновлялось, Notion/VIA/Portfolio/role files не менялись.
+
+**Следующий адресат:** Owner сохраняет очередь и передаёт Coach фактический publication/Close result либо новый авторизованный Strategy handoff при наступлении. После реального C Coach возвращает content result Strategist для acceptance и D recommendation, interface findings — Master, существенный project delta — Overview. Ownership возвращён Owner; C ожидает естественный случай, D не начат.
+
 #### Минимум будущей инструкции Coach
 
 Master подготавливает здесь цельный текст, пригодный для передачи одной ссылкой:
