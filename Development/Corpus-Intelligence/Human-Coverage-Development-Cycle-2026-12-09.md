@@ -1423,6 +1423,56 @@ Commit: `4a6a4fb8568f78888169ef73c16aa97ec92bcbda`. [Зафиксированн�
 
 **Статус:** Master 1/7 вставок записана и проверена; Coach 5/7 pending; Strategist 1/7 pending; общий B OPEN, recovery pending, C/D not started. Ownership → Coach. 
 
+#### 10.2.8. Editorial Coach — B: пять вставок и передача Strategist (11.12.2026)
+
+**Verdict:** `COACH B TARGET COMPLETE / READBACK PASS`. Выполнен согласованный CS-H2-01 §10.2.6 по Owner gate §10.2.7. Исходные три файла перечитаны перед записью; все пять точек существовали по одному разу, H2-дублей и material conflict не обнаружено. Ниже exact additions; предшествующий текст не заменялся и не удалялся.
+
+**[Editors/Coach/README.md](https://github.com/inprofundo777-wq/editorial_system/blob/bb1022b6650d6b249cee5f0b0985e9f94b1d73e2/Editors/Coach/README.md)** — commit `bb1022b6650d6b249cee5f0b0985e9f94b1d73e2`; readback blob `39e8b1ff8da5459b70b6ecc01f52dd0fb6314943`, exact full-content match PASS; 1 insertion, each occurs once.
+
+После `Owner не обязан перечислять пакет вручную.` добавлено:
+
+```diff
++ При релевантном вопросе человеческого покрытия, различия/повтора, reader promise либо verified Close материала pilot set открой [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md), §9.4.9, §9.5.12 и §10. Используй только согласованный Strategist slice; отсутствие релевантности не требует дополнительной классификации.
+```
+
+**[Editors/Coach/Workflow.md](https://github.com/inprofundo777-wq/editorial_system/blob/3195e6f4e1adc64b960987b303fd3a1c60708b1b/Editors/Coach/Workflow.md)** — commit `3195e6f4e1adc64b960987b303fd3a1c60708b1b`; readback blob `6ba94e43f48ab10bce33c533fdf69fdac11b7be5`, exact full-content match PASS; 3 insertions, each occurs once.
+
+После `13. возвращает Owner полный документ одним Markdown-блоком.` добавлено:
+
+```diff
++ В bounded H2 case перед формированием Source Handoff проверить, предоставил ли Strategist применимый шестипольный slice (§10.2.1 [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md)). При отсутствии существенного content input запросить Strategist; не реконструировать Strategy, не переоткрывать Portfolio. Передавать профильному Editor только нужный смысловой вход в действующем Active Handoff.
+```
+
+После `- какой следующий результат действительно требуется.` добавлено:
+
+```diff
++ Если существующий VIA относится к bounded H2 case, перед новым Source/Active Handoff проверить применимый шестипольный Strategist slice и evidence boundary по [Current H2 pilot](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md). При отсутствии существенного content input запросить Strategist; не реконструировать Portfolio и не передавать полный neighborhood Editor
+```
+
+После `В Notion попадает только после признания durable content intelligence.` добавлено:
+
+```diff
++ Для релевантного H2 case после verified Final Close передать Strategist публичный URL, фактическую corpus function, material deviation/границу либо NO MATERIAL SIGNAL и краткий use finding (решение, использованные поля, шум/нагрузка). До verified publication — ACTIVE / NOT COVERAGE. Не менять relations или Node Status от имени Coach.
+```
+
+**[Editors/Coach/Checklist.md](https://github.com/inprofundo777-wq/editorial_system/blob/7b940e61a6c525346c8f0ab366e63c71df0a54c8/Editors/Coach/Checklist.md)** — commit `7b940e61a6c525346c8f0ab366e63c71df0a54c8`; readback blob `d230df820d0da3e480fed3cd7c49b3297582f0de`, exact full-content match PASS; 1 insertion, each occurs once.
+
+После `- [ ] VIA не был заменён параллельным итоговым документом.` добавлено:
+
+```diff
++ - [ ] Если применим bounded H2 pilot, проверены источник, Strategist slice, evidence boundary и возврат при verified Close; если неприменим — дополнительный шаг не нужен. [H2](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Human-Coverage-Development-Cycle-2026-12-09.md).
+```
+
+**Навигационный readback:** README §4 показывает релевантный trigger и Current H2 pilot; Workflow §6.2/§6.4 разделяет новый и существующий VIA и требует Strategist slice перед handoff; §10.3 задаёт factual return после verified Close; Checklist §9 условно проверяет применимость. Ссылки в добавленных строках ведут в canonical carrier. Это проверка записанного интерфейса самим Coach, **не** независимый fresh-context recovery и **не** live use.
+
+##### Следующая инструкция — Strategist: единственная Matrix insertion B
+
+Owner gate на весь B уже дан в §10.2.7; повторное разрешение не требуется. Прочитай согласованный §10.2.6 и актуальную [Corpus Meaning Matrix](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Corpus-Intelligence/Corpus-Meaning-Matrix.md). Проверь отсутствие дубля и material conflict, затем **после вводной цитаты** добавь ровно согласованный текст Matrix target из последней строки таблицы §10.2.6. Не заменяй границу Matrix v0.2 (35 опубликованных материалов) числом H2 (42 observations); не повышай PX до опубликованного coverage. При конфликте останови этот target и верни Master точное расхождение.
+
+После записи перечитай полный файл; в этом carrier укажи exact diff, commit, readback и результат. Верни Master одну ссылку для итоговой проверки всех семи вставок и доступности интерфейса B. Не меняй VIA, Portfolio, Notion или ролевые файлы Coach; C/D не активировать. Шестипольный content slice предоставляется только при фактически активированном релевантном случае.
+
+**Состояние:** Master 1/7 PASS; Coach 5/7 PASS; Strategist 1/7 pending. Общий B OPEN, итоговая проверка Master и независимый recovery pending; C/D not started. Ownership → Strategist для своего Matrix target; затем → Master для final B readback.
+
 #### Минимум будущей инструкции Coach
 
 Master подготавливает здесь цельный текст, пригодный для передачи одной ссылкой:
